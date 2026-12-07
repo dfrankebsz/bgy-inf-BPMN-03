@@ -112,6 +112,40 @@ add('loesung-test-ue4',[
  N('ce','end','Auftrag gestartet',1760,316,pool='Druckerei')],
  [E('k0','ks'),E('ks','kb'),E('kb','ka'),E('ka','kf'),E('kf','ke'),E('c0','s'),E('send','ce')])
 
+# UE 4 V2: Abschlussfall genau entsprechend w10 (nur EINE AND-Parallelität).
+# Die Lanes entsprechen dem WR-Unterricht: Vertrieb, Design, Lager, Produktion.
+ps=[P('Schule',25,180,w=1940),P('CampusPrint',250,770,lanes=[('Vertrieb',250,185),('Design',435,275),('Lager',710,145),('Produktion',855,165)],w=1940)]
+ns=[N('ks0','start','Anfrage vorbereitet',100,90,pool='Schule'),
+ N('ks','msgSend','Anfrage senden',230,91,pool='Schule'),
+ N('kr','msgCatch','Rückfrage empfangen',620,91,pool='Schule'),
+ N('ka','msgSend','Ergänzung senden',890,91,pool='Schule'),
+ N('kf','msgCatch','Freigabe empfangen',1785,91,pool='Schule'),
+ N('ke','end','Freigabe erhalten',1880,91,pool='Schule'),
+ N('c0','start','Bearbeitung beginnt',135,307,pool='CampusPrint'),
+ N('s','msgCatch','Anfrage empfangen',245,307,pool='CampusPrint'),
+ N('c','task','Angaben prüfen',365,303,pool='CampusPrint'),
+ N('x','xor','Angaben vollständig?',570,303,pool='CampusPrint'),
+ N('ask','msgSend','Rückfrage senden',790,307,pool='CampusPrint'),
+ N('ans','msgCatch','Ergänzung erhalten',1010,307,pool='CampusPrint'),
+ N('split','and','',610,493,pool='CampusPrint'),
+ N('d','task','Motiv prüfen',805,493,pool='CampusPrint'),
+ N('dx','xor','Motiv geeignet?',1010,493,pool='CampusPrint'),
+ N('rev','task','Motiv korrigieren',975,616,pool='CampusPrint'),
+ N('file','task','Druckdatei erstellen',1215,493,pool='CampusPrint'),
+ N('stock','task','Bestand prüfen und Rohlinge bereitstellen',975,740,w=195,h=75,pool='CampusPrint'),
+ N('join','and','',1460,526,pool='CampusPrint'),
+ N('approval','task','Auftrag freigeben',1580,896,pool='CampusPrint'),
+ N('send','msgSend','Freigabe senden',1790,310,pool='CampusPrint'),
+ N('ce','end','Freigabe gesendet',1890,310,pool='CampusPrint')]
+es=[E('ks0','ks'),E('ks','kr'),E('kr','ka'),E('ka','kf'),E('kf','ke'),
+ E('ks','s','message','Anfrage'),E('c0','s'),E('s','c'),E('c','x'),
+ E('x','ask','seq','Nein'),E('ask','ans'),E('ask','kr','message','Rückfrage'),
+ E('ka','ans','message','Ergänzung'),E('ans','c','seq','erneut prüfen',[(1090,412),(450,412)]),
+ E('x','split','seq','Ja'),E('split','d'),E('split','stock','seq','',[(695,690),(1073,710)]),
+ E('d','dx'),E('dx','rev','seq','Nein',[(1080,597)]),E('rev','d','seq','erneut prüfen',[(1045,700),(855,700)]),
+ E('dx','file','seq','Ja'),E('file','join'),E('stock','join'),
+ E('join','approval'),E('approval','send'),E('send','ce'),E('send','kf','message','Freigabe')]
+DGRAMS['loesung-festival']=S(2000,1045,ps,ns,es)
 # Style helpers
 STYLE={'start':'ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#EAF5FF;strokeColor=#2C6089;',
 'end':'ellipse;whiteSpace=wrap;html=1;strokeWidth=6;fillColor=#FFF3F4;strokeColor=#AC3E55;',
@@ -185,9 +219,16 @@ def svg(spec):
    st=(ax,ay+(a['h']/2 if byy>ay else -a['h']/2));en=(bx,byy-(b['h']/2 if byy>ay else -b['h']/2));
   elif e['kind']=='data':st=(ax,ay);en=(bx,byy)
   else:
-   if e['points'] or (bx+20<ax):st=(ax,ay+a['h']/2);en=(bx,byy+b['h']/2)
+   if e['points']:
+    st=(ax,ay+a['h']/2);en=(bx,byy-b['h']/2 if byy>ay+30 else byy+b['h']/2)
+   elif (bx+20<ax):st=(ax,ay+a['h']/2);en=(bx,byy+b['h']/2)
    else:st=(a['x']+a['w'],ay);en=(b['x'],byy)
   pts=[st]+e['points']+[en]
+  # Bei der UE-4-Abschlussaufgabe muss der Materialzweig sichtbar getrennt
+  # von der Motiv-Rückschleife verlaufen; sonst kreuzen sich die Pfeile.
+  if spec is DGRAMS.get('loesung-festival') and e['s']=='split' and e['t']=='stock':
+   st=(ax,a['y']+a['h']);en=(b['x'],byy)
+   pts=[st,(ax,byy),en]
   # polyline with very simple intelligent midpoint for different y if no points
   if len(pts)==2 and e['kind']=='seq' and abs(st[1]-en[1])>90:pts=[st,((st[0]+en[0])/2,st[1]),((st[0]+en[0])/2,en[1]),en]
   path='M '+' L '.join(f'{x:.0f},{y:.0f}' for x,y in pts)
@@ -220,7 +261,7 @@ def svg(spec):
   label=n['txt']
   if label:
    if typ in ('task','data'):
-    lines=textwrap.wrap(label,width=20,break_long_words=False) or [''];font=14 if typ=='task' else 13
+    lines=textwrap.wrap(label,width=20,break_long_words=False) or [''];font=15 if typ=='task' else 14
     for i,line in enumerate(lines):out.append(f'<text x="{cx}" y="{cy+(i-(len(lines)-1)/2)*17+5:.0f}" text-anchor="middle" font-family="Arial,sans-serif" font-size="{font}" fill="#2B3E60">{html.escape(line)}</text>')
    else:
     lines=textwrap.wrap(label,width=25,break_long_words=False) or ['']
@@ -239,6 +280,8 @@ for name,spec in DGRAMS.items():
 try:
  import cairosvg
  for p in D.glob('*.svg'):
-  cairosvg.svg2png(url=str(p),write_to=str(p.with_suffix('.png')),output_width=1400)
+  cairosvg.svg2png(url=str(p),write_to=str(p.with_suffix('.png')),output_width=2000)
 except Exception as ex:print('PNG-Export nicht verfügbar:',ex)
+import json
+(Path(__file__).resolve().parents[1]/'tests'/'diagram-specs.json').write_text(json.dumps(DGRAMS,ensure_ascii=False,indent=2),encoding='utf8')
 print('Created',len(DGRAMS),'drawio + SVG + PNG diagrams')

@@ -32,9 +32,9 @@
 <rect x="491.0" y="301.0" width="30" height="20" fill="white" stroke="#275E8C" stroke-width="2"/><path d="M 491.0 301.0 L 506.0 314.0 L 521.0 301.0" fill="none" stroke="#275E8C" stroke-width="2"/>
 <text x="506.0" y="356" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Bestellung empfangen</text>
 <rect x="740" y="282" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="816.0" y="320" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Bestellung erfassen</text>
+<text x="816.0" y="320" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Bestellung erfassen</text>
 <rect x="1100" y="415" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="1176.0" y="452" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Motiv prüfen</text>
+<text x="1176.0" y="452" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Motiv prüfen</text>
 <circle cx="1541.0" cy="442.0" r="22.0" fill="#FFF1F4" stroke="#A43852" stroke-width="6"/>
 <text x="1541.0" y="487" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Prüfung beendet</text>
 <circle cx="101.0" cy="121.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>

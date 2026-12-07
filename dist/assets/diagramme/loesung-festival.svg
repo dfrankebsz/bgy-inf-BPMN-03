@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1045" width="2000" height="1045"><defs>
+<marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#304565"/></marker>
+<marker id="msg" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M1,1 L8,4.5 L1,8" stroke="#8755B4" stroke-width="2" fill="none"/></marker>
+<marker id="dataarr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8" stroke="#887A4A" stroke-width="2" fill="none"/></marker></defs>
+<rect width="2000" height="1045" fill="#F7F9FD"/>
+<rect x="30" y="25" width="1940" height="180" fill="#FFFFFF" stroke="#566B9A" stroke-width="3"/>
+<rect x="30" y="25" width="55" height="180" fill="#EBF0FD" stroke="#566B9A" stroke-width="2"/>
+<text transform="translate(64 115.0) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#283B65">Schule</text>
+<rect x="30" y="250" width="1940" height="770" fill="#FFFFFF" stroke="#566B9A" stroke-width="3"/>
+<rect x="30" y="250" width="55" height="770" fill="#EBF0FD" stroke="#566B9A" stroke-width="2"/>
+<text transform="translate(64 635.0) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#283B65">CampusPrint</text>
+<rect x="85" y="250" width="1885" height="185" fill="none" stroke="#D7DEED" stroke-width="1.5"/>
+<text transform="translate(114 342.5) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#5A6B8B">Vertrieb</text>
+<rect x="85" y="435" width="1885" height="275" fill="none" stroke="#D7DEED" stroke-width="1.5"/>
+<text transform="translate(114 572.5) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#5A6B8B">Design</text>
+<rect x="85" y="710" width="1885" height="145" fill="none" stroke="#D7DEED" stroke-width="1.5"/>
+<text transform="translate(114 782.5) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#5A6B8B">Lager</text>
+<rect x="85" y="855" width="1885" height="165" fill="none" stroke="#D7DEED" stroke-width="1.5"/>
+<text transform="translate(114 937.5) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#5A6B8B">Produktion</text>
+<path d="M 152,116 L 230,117" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 282,117 L 620,117" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 672,117 L 890,117" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 942,117 L 1785,117" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 1837,117 L 1880,117" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 256,143 L 271,307" fill="none" stroke="#8755B4" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 6" marker-end="url(#msg)"/>
+<circle cx="256" cy="143" r="4.5" fill="white" stroke="#8755B4" stroke-width="2"/>
+<text x="264" y="217" text-anchor="middle" font-size="12" font-weight="bold" font-family="Arial,sans-serif" fill="#8755B4" stroke="white" stroke-width="4" paint-order="stroke">Anfrage</text>
+<path d="M 187,333 L 245,333" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 297,333 L 365,336" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 517,336 L 570,335" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 634,335 L 790,333" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<text x="712" y="326" text-anchor="middle" font-size="12" font-weight="bold" font-family="Arial,sans-serif" fill="#304565" stroke="white" stroke-width="4" paint-order="stroke">Nein</text>
+<path d="M 842,333 L 1010,333" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 816,307 L 646,143" fill="none" stroke="#8755B4" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 6" marker-end="url(#msg)"/>
+<circle cx="816" cy="307" r="4.5" fill="white" stroke="#8755B4" stroke-width="2"/>
+<text x="731" y="217" text-anchor="middle" font-size="12" font-weight="bold" font-family="Arial,sans-serif" fill="#8755B4" stroke="white" stroke-width="4" paint-order="stroke">Rückfrage</text>
+<path d="M 916,143 L 1036,307" fill="none" stroke="#8755B4" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 6" marker-end="url(#msg)"/>
+<circle cx="916" cy="143" r="4.5" fill="white" stroke="#8755B4" stroke-width="2"/>
+<text x="976" y="217" text-anchor="middle" font-size="12" font-weight="bold" font-family="Arial,sans-serif" fill="#8755B4" stroke="white" stroke-width="4" paint-order="stroke">Ergänzung</text>
+<path d="M 1036,359 L 1090,412 L 450,412 L 441,368" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<text x="738" y="356" text-anchor="middle" font-size="12" font-weight="bold" font-family="Arial,sans-serif" fill="#304565" stroke="white" stroke-width="4" paint-order="stroke">erneut prüfen</text>
+<path d="M 634,335 L 622,335 L 622,525 L 610,525" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<text x="622" y="422" text-anchor="middle" font-size="12" font-weight="bold" font-family="Arial,sans-serif" fill="#304565" stroke="white" stroke-width="4" paint-order="stroke">Ja</text>
+<path d="M 674,525 L 805,526" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 642,557 L 642,778 L 975,778" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 957,526 L 1010,525" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 1042,557 L 1080,597 L 1051,616" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<text x="1046" y="578" text-anchor="middle" font-size="12" font-weight="bold" font-family="Arial,sans-serif" fill="#304565" stroke="white" stroke-width="4" paint-order="stroke">Nein</text>
+<path d="M 1051,681 L 1045,700 L 855,700 L 881,558" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<text x="966" y="612" text-anchor="middle" font-size="12" font-weight="bold" font-family="Arial,sans-serif" fill="#304565" stroke="white" stroke-width="4" paint-order="stroke">erneut prüfen</text>
+<path d="M 1074,525 L 1215,526" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<text x="1144" y="517" text-anchor="middle" font-size="12" font-weight="bold" font-family="Arial,sans-serif" fill="#304565" stroke="white" stroke-width="4" paint-order="stroke">Ja</text>
+<path d="M 1367,526 L 1460,558" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 1170,778 L 1315,778 L 1315,558 L 1460,558" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 1524,558 L 1552,558 L 1552,928 L 1580,928" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 1732,928 L 1761,928 L 1761,336 L 1790,336" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 1842,336 L 1890,336" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<path d="M 1816,310 L 1811,143" fill="none" stroke="#8755B4" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 6" marker-end="url(#msg)"/>
+<circle cx="1816" cy="310" r="4.5" fill="white" stroke="#8755B4" stroke-width="2"/>
+<text x="1814" y="218" text-anchor="middle" font-size="12" font-weight="bold" font-family="Arial,sans-serif" fill="#8755B4" stroke="white" stroke-width="4" paint-order="stroke">Freigabe</text>
+<circle cx="126.0" cy="116.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
+<text x="126.0" y="161" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Anfrage vorbereitet</text>
+<circle cx="256.0" cy="117.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
+<circle cx="256.0" cy="117.0" r="17.0" fill="none" stroke="#245D94" stroke-width="2"/>
+<rect x="241.0" y="107.0" width="30" height="20" fill="#275E8C" stroke="#275E8C" stroke-width="1.5"/>
+<path d="M 241.0 107.0 L 256.0 120.0 L 271.0 107.0" fill="none" stroke="white" stroke-width="2"/>
+<text x="256.0" y="162" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Anfrage senden</text>
+<circle cx="646.0" cy="117.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
+<circle cx="646.0" cy="117.0" r="17.0" fill="none" stroke="#245D94" stroke-width="2"/>
+<rect x="631.0" y="107.0" width="30" height="20" fill="white" stroke="#275E8C" stroke-width="2"/><path d="M 631.0 107.0 L 646.0 120.0 L 661.0 107.0" fill="none" stroke="#275E8C" stroke-width="2"/>
+<text x="646.0" y="162" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Rückfrage empfangen</text>
+<circle cx="916.0" cy="117.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
+<circle cx="916.0" cy="117.0" r="17.0" fill="none" stroke="#245D94" stroke-width="2"/>
+<rect x="901.0" y="107.0" width="30" height="20" fill="#275E8C" stroke="#275E8C" stroke-width="1.5"/>
+<path d="M 901.0 107.0 L 916.0 120.0 L 931.0 107.0" fill="none" stroke="white" stroke-width="2"/>
+<text x="916.0" y="162" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Ergänzung senden</text>
+<circle cx="1811.0" cy="117.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
+<circle cx="1811.0" cy="117.0" r="17.0" fill="none" stroke="#245D94" stroke-width="2"/>
+<rect x="1796.0" y="107.0" width="30" height="20" fill="white" stroke="#275E8C" stroke-width="2"/><path d="M 1796.0 107.0 L 1811.0 120.0 L 1826.0 107.0" fill="none" stroke="#275E8C" stroke-width="2"/>
+<text x="1811.0" y="162" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Freigabe empfangen</text>
+<circle cx="1906.0" cy="117.0" r="22.0" fill="#FFF1F4" stroke="#A43852" stroke-width="6"/>
+<text x="1906.0" y="162" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Freigabe erhalten</text>
+<circle cx="161.0" cy="333.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
+<text x="161.0" y="378" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Bearbeitung beginnt</text>
+<circle cx="271.0" cy="333.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
+<circle cx="271.0" cy="333.0" r="17.0" fill="none" stroke="#245D94" stroke-width="2"/>
+<rect x="256.0" y="323.0" width="30" height="20" fill="white" stroke="#275E8C" stroke-width="2"/><path d="M 256.0 323.0 L 271.0 336.0 L 286.0 323.0" fill="none" stroke="#275E8C" stroke-width="2"/>
+<text x="271.0" y="378" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Anfrage empfangen</text>
+<rect x="365" y="303" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
+<text x="441.0" y="340" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Angaben prüfen</text>
+<path d="M602.0 305 L632 335.0 L602.0 365 L572 335.0Z" fill="#FFF2D7" stroke="#987134" stroke-width="2.4"/>
+<text x="602.0" y="347.0" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#303D58">X</text>
+<text x="602.0" y="386" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Angaben vollständig?</text>
+<circle cx="816.0" cy="333.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
+<circle cx="816.0" cy="333.0" r="17.0" fill="none" stroke="#245D94" stroke-width="2"/>
+<rect x="801.0" y="323.0" width="30" height="20" fill="#275E8C" stroke="#275E8C" stroke-width="1.5"/>
+<path d="M 801.0 323.0 L 816.0 336.0 L 831.0 323.0" fill="none" stroke="white" stroke-width="2"/>
+<text x="816.0" y="378" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Rückfrage senden</text>
+<circle cx="1036.0" cy="333.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
+<circle cx="1036.0" cy="333.0" r="17.0" fill="none" stroke="#245D94" stroke-width="2"/>
+<rect x="1021.0" y="323.0" width="30" height="20" fill="white" stroke="#275E8C" stroke-width="2"/><path d="M 1021.0 323.0 L 1036.0 336.0 L 1051.0 323.0" fill="none" stroke="#275E8C" stroke-width="2"/>
+<text x="1036.0" y="378" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Ergänzung erhalten</text>
+<path d="M642.0 495 L672 525.0 L642.0 555 L612 525.0Z" fill="#E7F9EC" stroke="#31885D" stroke-width="2.4"/>
+<text x="642.0" y="537.0" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#303D58">+</text>
+<rect x="805" y="493" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
+<text x="881.0" y="530" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Motiv prüfen</text>
+<path d="M1042.0 495 L1072 525.0 L1042.0 555 L1012 525.0Z" fill="#FFF2D7" stroke="#987134" stroke-width="2.4"/>
+<text x="1042.0" y="537.0" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#303D58">X</text>
+<text x="1042.0" y="576" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Motiv geeignet?</text>
+<rect x="975" y="616" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
+<text x="1051.0" y="654" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Motiv korrigieren</text>
+<rect x="1215" y="493" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
+<text x="1291.0" y="530" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Druckdatei erstellen</text>
+<rect x="975" y="740" width="195" height="75" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
+<text x="1072.5" y="766" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Bestand prüfen und</text>
+<text x="1072.5" y="782" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Rohlinge</text>
+<text x="1072.5" y="800" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">bereitstellen</text>
+<path d="M1492.0 528 L1522 558.0 L1492.0 588 L1462 558.0Z" fill="#E7F9EC" stroke="#31885D" stroke-width="2.4"/>
+<text x="1492.0" y="570.0" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#303D58">+</text>
+<rect x="1580" y="896" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
+<text x="1656.0" y="934" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Auftrag freigeben</text>
+<circle cx="1816.0" cy="336.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
+<circle cx="1816.0" cy="336.0" r="17.0" fill="none" stroke="#245D94" stroke-width="2"/>
+<rect x="1801.0" y="326.0" width="30" height="20" fill="#275E8C" stroke="#275E8C" stroke-width="1.5"/>
+<path d="M 1801.0 326.0 L 1816.0 339.0 L 1831.0 326.0" fill="none" stroke="white" stroke-width="2"/>
+<text x="1816.0" y="381" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Freigabe senden</text>
+<circle cx="1916.0" cy="336.0" r="22.0" fill="#FFF1F4" stroke="#A43852" stroke-width="6"/>
+<text x="1916.0" y="381" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Freigabe gesendet</text>
+</svg>

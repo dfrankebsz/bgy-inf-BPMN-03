@@ -16,13 +16,13 @@
 <circle cx="136.0" cy="232.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
 <text x="136.0" y="277" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Prüfung beginnt</text>
 <rect x="725" y="201" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="801.0" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Motiv prüfen</text>
+<text x="801.0" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Motiv prüfen</text>
 <circle cx="1546.0" cy="232.0" r="22.0" fill="#FFF1F4" stroke="#A43852" stroke-width="6"/>
 <text x="1546.0" y="277" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Prüfung abgeschlossen</text>
 <path d="M510 90 H600 L622 112 V155 H510 Z" fill="#FFFBE8" stroke="#938148" stroke-width="2.4"/><path d="M600 90 V112 H622" fill="none" stroke="#938148" stroke-width="2"/>
-<text x="566.0" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#2B3E60">Bestellung</text>
+<text x="566.0" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Bestellung</text>
 <path d="M730 90 H820 L842 112 V155 H730 Z" fill="#FFFBE8" stroke="#938148" stroke-width="2.4"/><path d="M820 90 V112 H842" fill="none" stroke="#938148" stroke-width="2"/>
-<text x="786.0" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#2B3E60">Druckvorlage</text>
+<text x="786.0" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Druckvorlage</text>
 <path d="M1070 345 H1160 L1182 367 V410 H1070 Z" fill="#FFFBE8" stroke="#938148" stroke-width="2.4"/><path d="M1160 345 V367 H1182" fill="none" stroke="#938148" stroke-width="2"/>
-<text x="1126.0" y="382" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#2B3E60">Prüfprotokoll</text>
+<text x="1126.0" y="382" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Prüfprotokoll</text>
 </svg>

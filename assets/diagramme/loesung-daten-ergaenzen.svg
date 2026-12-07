@@ -19,16 +19,16 @@
 <circle cx="151.0" cy="126.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
 <text x="151.0" y="171" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Bestellung eingegangen</text>
 <rect x="360" y="93" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="436.0" y="130" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Bestellung prüfen</text>
+<text x="436.0" y="130" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Bestellung prüfen</text>
 <rect x="785" y="262" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="861.0" y="291" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Freigabe</text>
-<text x="861.0" y="308" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">dokumentieren</text>
+<text x="861.0" y="291" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Freigabe</text>
+<text x="861.0" y="308" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">dokumentieren</text>
 <circle cx="1276.0" cy="290.0" r="22.0" fill="#FFF1F4" stroke="#A43852" stroke-width="6"/>
 <text x="1276.0" y="335" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Freigabe gespeichert</text>
 <path d="M360 238 H450 L472 260 V303 H360 Z" fill="#FFFBE8" stroke="#938148" stroke-width="2.4"/><path d="M450 238 V260 H472" fill="none" stroke="#938148" stroke-width="2"/>
-<text x="416.0" y="276" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#2B3E60">Bestellung</text>
+<text x="416.0" y="276" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Bestellung</text>
 <path d="M566 238 H656 L678 260 V303 H566 Z" fill="#FFFBE8" stroke="#938148" stroke-width="2.4"/><path d="M656 238 V260 H678" fill="none" stroke="#938148" stroke-width="2"/>
-<text x="622.0" y="276" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#2B3E60">Größenliste</text>
+<text x="622.0" y="276" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Größenliste</text>
 <path d="M1045 387 H1135 L1157 409 V452 H1045 Z" fill="#FFFBE8" stroke="#938148" stroke-width="2.4"/><path d="M1135 387 V409 H1157" fill="none" stroke="#938148" stroke-width="2"/>
-<text x="1101.0" y="424" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#2B3E60">Freigabeprotokoll</text>
+<text x="1101.0" y="424" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Freigabeprotokoll</text>
 </svg>

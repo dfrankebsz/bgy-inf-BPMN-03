@@ -27,15 +27,15 @@
 <path d="M272.0 115 L302 145.0 L272.0 175 L242 145.0Z" fill="#E7F9EC" stroke="#31885D" stroke-width="2.4"/>
 <text x="272.0" y="157.0" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#303D58">+</text>
 <rect x="435" y="111" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="511.0" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Druckdatei</text>
-<text x="511.0" y="157" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">vorbereiten</text>
+<text x="511.0" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Druckdatei</text>
+<text x="511.0" y="157" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">vorbereiten</text>
 <rect x="435" y="356" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="511.0" y="394" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Material prüfen</text>
+<text x="511.0" y="394" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Material prüfen</text>
 <path d="M772.0 358 L802 388.0 L772.0 418 L742 388.0Z" fill="#FFF2D7" stroke="#987134" stroke-width="2.4"/>
 <text x="772.0" y="400.0" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#303D58">X</text>
 <text x="772.0" y="439" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Artikel verfügbar?</text>
 <rect x="940" y="468" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="1016.0" y="506" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Auftrag stornieren</text>
+<text x="1016.0" y="506" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Auftrag stornieren</text>
 <circle cx="1266.0" cy="496.0" r="22.0" fill="#FFF1F4" stroke="#A43852" stroke-width="3"/>
 <circle cx="1266.0" cy="496.0" r="17" fill="#27374D"/>
 <text x="1266.0" y="541" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Auftrag vollständig</text>
@@ -43,7 +43,7 @@
 <path d="M1197.0 147 L1227 177.0 L1197.0 207 L1167 177.0Z" fill="#E7F9EC" stroke="#31885D" stroke-width="2.4"/>
 <text x="1197.0" y="189.0" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#303D58">+</text>
 <rect x="1385" y="143" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="1461.0" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Druck starten</text>
+<text x="1461.0" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Druck starten</text>
 <circle cx="1671.0" cy="176.0" r="22.0" fill="#FFF1F4" stroke="#A43852" stroke-width="6"/>
 <text x="1671.0" y="221" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Druck gestartet</text>
 </svg>

@@ -4,7 +4,7 @@ const ids=new Map();function el(id){if(!ids.has(id))ids.set(id,{innerHTML:'',tex
 globalThis.document={getElementById:el,querySelectorAll(){return []},addEventListener(){},createElement(){return {className:'',textContent:'',remove(){}}},body:{append(){}}};globalThis.window={scrollY:0,scrollTo(){}};globalThis.localStorage={getItem(){return null},setItem(){}};globalThis.history={replaceState(){}};globalThis.location={hash:''};globalThis.fetch=async()=>({ok:false,status:401,headers:{get(){return 'application/json'}},json:async()=>({error:'nicht angemeldet'})});
 let js=await readFile(new URL('../app.js',import.meta.url),'utf8');
 const dataURL=new URL('../course-data.js',import.meta.url).href;
-js=js.replace("from './course-data.js?v=ue4'",`from '${dataURL}'`).replace(/\nboot\(\);\s*$/,'\n');
+js=js.replace("from './course-data.js?v=ue4-v2-wr'",`from '${dataURL}'`).replace(/\nboot\(\);\s*$/,'\n');
 js+='\nexport {renderHome,renderChapter,renderLegend,renderTest,renderBonus,renderSkills,renderInteractive,taskHTML,choicesFor,render};\n';
 const mod=await import('data:text/javascript;base64,'+Buffer.from(js).toString('base64'));
 const data=await import(dataURL);

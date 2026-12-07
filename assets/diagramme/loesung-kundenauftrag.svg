@@ -73,7 +73,7 @@
 <rect x="241.0" y="351.0" width="30" height="20" fill="white" stroke="#275E8C" stroke-width="2"/><path d="M 241.0 351.0 L 256.0 364.0 L 271.0 351.0" fill="none" stroke="#275E8C" stroke-width="2"/>
 <text x="256.0" y="406" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Bestellung erhalten</text>
 <rect x="440" y="328" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="516.0" y="366" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Angaben prüfen</text>
+<text x="516.0" y="366" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Angaben prüfen</text>
 <path d="M707.0 329 L737 359.0 L707.0 389 L677 359.0Z" fill="#FFF2D7" stroke="#987134" stroke-width="2.4"/>
 <text x="707.0" y="371.0" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#303D58">X</text>
 <text x="707.0" y="410" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Vollständig?</text>
@@ -87,12 +87,12 @@
 <rect x="1176.0" y="347.0" width="30" height="20" fill="white" stroke="#275E8C" stroke-width="2"/><path d="M 1176.0 347.0 L 1191.0 360.0 L 1206.0 347.0" fill="none" stroke="#275E8C" stroke-width="2"/>
 <text x="1191.0" y="402" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Ergänzung empfangen</text>
 <rect x="900" y="505" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="976.0" y="542" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Druckdatei prüfen</text>
+<text x="976.0" y="542" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Druckdatei prüfen</text>
 <path d="M1172.0 507 L1202 537.0 L1172.0 567 L1142 537.0Z" fill="#FFF2D7" stroke="#987134" stroke-width="2.4"/>
 <text x="1172.0" y="549.0" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#303D58">X</text>
 <text x="1172.0" y="588" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">geeignet?</text>
 <rect x="1080" y="592" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="1156.0" y="630" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Datei überarbeiten</text>
+<text x="1156.0" y="630" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Datei überarbeiten</text>
 <circle cx="1551.0" cy="531.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
 <circle cx="1551.0" cy="531.0" r="17.0" fill="none" stroke="#245D94" stroke-width="2"/>
 <rect x="1536.0" y="521.0" width="30" height="20" fill="#275E8C" stroke="#275E8C" stroke-width="1.5"/>

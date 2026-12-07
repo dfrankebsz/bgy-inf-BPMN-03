@@ -16,10 +16,10 @@
 <circle cx="151.0" cy="126.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
 <text x="151.0" y="171" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Bestellung eingegangen</text>
 <rect x="360" y="93" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="436.0" y="130" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Bestellung prüfen</text>
+<text x="436.0" y="130" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Bestellung prüfen</text>
 <rect x="785" y="262" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="861.0" y="291" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Freigabe</text>
-<text x="861.0" y="308" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">dokumentieren</text>
+<text x="861.0" y="291" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Freigabe</text>
+<text x="861.0" y="308" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">dokumentieren</text>
 <circle cx="1276.0" cy="290.0" r="22.0" fill="#FFF1F4" stroke="#A43852" stroke-width="6"/>
 <text x="1276.0" y="335" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Freigabe gespeichert</text>
 </svg>

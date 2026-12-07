@@ -30,8 +30,8 @@
 <circle cx="946" cy="147" r="4.5" fill="white" stroke="#8755B4" stroke-width="2"/>
 <text x="1046" y="225" text-anchor="middle" font-size="12" font-weight="bold" font-family="Arial,sans-serif" fill="#8755B4" stroke="white" stroke-width="4" paint-order="stroke">neue Datei</text>
 <path d="M 912,345 L 1120,345" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
-<path d="M 1146,371 L 1210,412 L 490,412 L 486,551" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
-<text x="816" y="453" text-anchor="middle" font-size="12" font-weight="bold" font-family="Arial,sans-serif" fill="#304565" stroke="white" stroke-width="4" paint-order="stroke">erneut prüfen</text>
+<path d="M 1146,371 L 1210,412 L 490,412 L 486,486" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
+<text x="816" y="420" text-anchor="middle" font-size="12" font-weight="bold" font-family="Arial,sans-serif" fill="#304565" stroke="white" stroke-width="4" paint-order="stroke">erneut prüfen</text>
 <path d="M 709,517 L 935,518" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
 <text x="822" y="510" text-anchor="middle" font-size="12" font-weight="bold" font-family="Arial,sans-serif" fill="#304565" stroke="white" stroke-width="4" paint-order="stroke">Ja</text>
 <path d="M 999,518 L 1072,518 L 1072,702 L 1145,702" fill="none" stroke="#304565" stroke-width="2.6" stroke-linejoin="round"  marker-end="url(#arr)"/>
@@ -64,7 +64,7 @@
 <rect x="171.0" y="333.0" width="30" height="20" fill="white" stroke="#275E8C" stroke-width="2"/><path d="M 171.0 333.0 L 186.0 346.0 L 201.0 333.0" fill="none" stroke="#275E8C" stroke-width="2"/>
 <text x="186.0" y="388" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Datei empfangen</text>
 <rect x="410" y="486" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="486.0" y="524" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Datei prüfen</text>
+<text x="486.0" y="524" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Datei prüfen</text>
 <path d="M677.0 487 L707 517.0 L677.0 547 L647 517.0Z" fill="#FFF2D7" stroke="#987134" stroke-width="2.4"/>
 <text x="677.0" y="529.0" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#303D58">X</text>
 <text x="677.0" y="568" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Qualität ausreichend?</text>
@@ -80,13 +80,13 @@
 <path d="M967.0 488 L997 518.0 L967.0 548 L937 518.0Z" fill="#E7F9EC" stroke="#31885D" stroke-width="2.4"/>
 <text x="967.0" y="530.0" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#303D58">+</text>
 <rect x="1145" y="670" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="1221.0" y="708" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Material beschaffen</text>
+<text x="1221.0" y="708" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Material beschaffen</text>
 <rect x="1145" y="490" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="1221.0" y="528" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Druck planen</text>
+<text x="1221.0" y="528" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Druck planen</text>
 <path d="M1447.0 558 L1477 588.0 L1447.0 618 L1417 588.0Z" fill="#E7F9EC" stroke="#31885D" stroke-width="2.4"/>
 <text x="1447.0" y="600.0" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#303D58">+</text>
 <rect x="1560" y="686" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="1636.0" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Produktion beginnen</text>
+<text x="1636.0" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Produktion beginnen</text>
 <circle cx="101.0" cy="121.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
 <text x="101.0" y="166" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Datei vorbereitet</text>
 <circle cx="101.0" cy="343.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>

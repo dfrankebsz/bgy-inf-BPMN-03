@@ -53,7 +53,7 @@
 <rect x="291.0" y="376.0" width="30" height="20" fill="white" stroke="#275E8C" stroke-width="2"/><path d="M 291.0 376.0 L 306.0 389.0 L 321.0 376.0" fill="none" stroke="#275E8C" stroke-width="2"/>
 <text x="306.0" y="431" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Bestellung empfangen</text>
 <rect x="460" y="356" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="536.0" y="394" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Bestellung prüfen</text>
+<text x="536.0" y="394" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Bestellung prüfen</text>
 <circle cx="756.0" cy="386.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
 <circle cx="756.0" cy="386.0" r="17.0" fill="none" stroke="#245D94" stroke-width="2"/>
 <rect x="741.0" y="376.0" width="30" height="20" fill="#275E8C" stroke="#275E8C" stroke-width="1.5"/>
@@ -64,8 +64,8 @@
 <rect x="1091.0" y="376.0" width="30" height="20" fill="white" stroke="#275E8C" stroke-width="2"/><path d="M 1091.0 376.0 L 1106.0 389.0 L 1121.0 376.0" fill="none" stroke="#275E8C" stroke-width="2"/>
 <text x="1106.0" y="431" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Ergänzung empfangen</text>
 <rect x="1280" y="354" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="1356.0" y="383" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Bestellung</text>
-<text x="1356.0" y="400" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">fortführen</text>
+<text x="1356.0" y="383" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Bestellung</text>
+<text x="1356.0" y="400" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">fortführen</text>
 <circle cx="1596.0" cy="386.0" r="22.0" fill="#FFF1F4" stroke="#A43852" stroke-width="6"/>
 <text x="1596.0" y="431" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Bearbeitung fortgesetzt</text>
 <circle cx="138.0" cy="386.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>

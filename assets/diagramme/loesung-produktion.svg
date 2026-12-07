@@ -35,31 +35,31 @@
 <circle cx="106.0" cy="111.0" r="22.0" fill="#E9F5FF" stroke="#245D94" stroke-width="3"/>
 <text x="106.0" y="156" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Bestellung erhalten</text>
 <rect x="220" y="81" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="296.0" y="118" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Bestellung prüfen</text>
+<text x="296.0" y="118" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Bestellung prüfen</text>
 <rect x="460" y="247" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="536.0" y="284" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Logo prüfen</text>
+<text x="536.0" y="284" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Logo prüfen</text>
 <path d="M712.0 250 L742 280.0 L712.0 310 L682 280.0Z" fill="#FFF2D7" stroke="#987134" stroke-width="2.4"/>
 <text x="712.0" y="292.0" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#303D58">X</text>
 <text x="712.0" y="331" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">geeignet?</text>
 <rect x="645" y="342" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="721.0" y="380" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Logo überarbeiten</text>
+<text x="721.0" y="380" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Logo überarbeiten</text>
 <path d="M962.0 251 L992 281.0 L962.0 311 L932 281.0Z" fill="#E7F9EC" stroke="#31885D" stroke-width="2.4"/>
 <text x="962.0" y="293.0" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#303D58">+</text>
 <rect x="1135" y="247" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="1211.0" y="284" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Druckdatei erstellen</text>
+<text x="1211.0" y="284" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Druckdatei erstellen</text>
 <rect x="1135" y="453" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="1211.0" y="482" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Trikots</text>
-<text x="1211.0" y="499" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">bereitstellen</text>
+<text x="1211.0" y="482" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Trikots</text>
+<text x="1211.0" y="499" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">bereitstellen</text>
 <path d="M1432.0 290 L1462 320.0 L1432.0 350 L1402 320.0Z" fill="#E7F9EC" stroke="#31885D" stroke-width="2.4"/>
 <text x="1432.0" y="332.0" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#303D58">+</text>
 <rect x="1515" y="625" width="152" height="65" rx="13" fill="#F7FBFF" stroke="#3A658B" stroke-width="2.4"/>
-<text x="1591.0" y="662" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Produktion starten</text>
+<text x="1591.0" y="662" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2B3E60">Produktion starten</text>
 <circle cx="1731.0" cy="659.0" r="22.0" fill="#FFF1F4" stroke="#A43852" stroke-width="6"/>
 <text x="1731.0" y="704" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#31445F">Produktion gestartet</text>
 <path d="M205 215 H295 L317 237 V280 H205 Z" fill="#FFFBE8" stroke="#938148" stroke-width="2.4"/><path d="M295 215 V237 H317" fill="none" stroke="#938148" stroke-width="2"/>
-<text x="261.0" y="252" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#2B3E60">Bestellung</text>
+<text x="261.0" y="252" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Bestellung</text>
 <path d="M465 359 H555 L577 381 V424 H465 Z" fill="#FFFBE8" stroke="#938148" stroke-width="2.4"/><path d="M555 359 V381 H577" fill="none" stroke="#938148" stroke-width="2"/>
-<text x="521.0" y="396" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#2B3E60">Logo-Datei</text>
+<text x="521.0" y="396" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Logo-Datei</text>
 <path d="M1350 90 H1440 L1462 112 V155 H1350 Z" fill="#FFFBE8" stroke="#938148" stroke-width="2.4"/><path d="M1440 90 V112 H1462" fill="none" stroke="#938148" stroke-width="2"/>
-<text x="1406.0" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#2B3E60">Druckdatei</text>
+<text x="1406.0" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#2B3E60">Druckdatei</text>
 </svg>

@@ -1,0 +1,3027 @@
+{
+  "aufgabe-verbindungen": {
+    "w": 1840,
+    "h": 555,
+    "pools": [
+      {
+        "name": "Kundin",
+        "x": 30,
+        "y": 38,
+        "w": 1770,
+        "h": 170,
+        "lanes": []
+      },
+      {
+        "name": "CampusPrint",
+        "x": 30,
+        "y": 247,
+        "w": 1770,
+        "h": 258,
+        "lanes": [
+          [
+            "Kundenservice",
+            247,
+            129
+          ],
+          [
+            "Design",
+            376,
+            129
+          ]
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "k1",
+        "typ": "msgSend",
+        "txt": "Bestellung senden",
+        "x": 150,
+        "y": 95,
+        "w": 52,
+        "h": 52,
+        "pool": "Kundin"
+      },
+      {
+        "id": "c1",
+        "typ": "msgCatch",
+        "txt": "Bestellung empfangen",
+        "x": 480,
+        "y": 285,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "c2",
+        "typ": "task",
+        "txt": "Bestellung erfassen",
+        "x": 740,
+        "y": 282,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "c3",
+        "typ": "task",
+        "txt": "Motiv prüfen",
+        "x": 1100,
+        "y": 415,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "e1",
+        "typ": "end",
+        "txt": "Prüfung beendet",
+        "x": 1515,
+        "y": 416,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "k0",
+        "typ": "start",
+        "txt": "Bestellung fertig",
+        "x": 75,
+        "y": 95,
+        "w": 52,
+        "h": 52,
+        "pool": "Kundin"
+      },
+      {
+        "id": "c0",
+        "typ": "start",
+        "txt": "Bearbeitung beginnt",
+        "x": 380,
+        "y": 285,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      }
+    ],
+    "edges": [
+      {
+        "s": "k1",
+        "t": "c1",
+        "kind": "seq",
+        "label": "falsch: Sequenzfluss",
+        "points": []
+      },
+      {
+        "s": "c1",
+        "t": "c2",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "c2",
+        "t": "c3",
+        "kind": "message",
+        "label": "falsch: Nachricht",
+        "points": []
+      },
+      {
+        "s": "c3",
+        "t": "e1",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "k0",
+        "t": "k1",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "c0",
+        "t": "c1",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      }
+    ]
+  },
+  "loesung-verbindungen": {
+    "w": 1840,
+    "h": 555,
+    "pools": [
+      {
+        "name": "Kundin",
+        "x": 30,
+        "y": 38,
+        "w": 1770,
+        "h": 170,
+        "lanes": []
+      },
+      {
+        "name": "CampusPrint",
+        "x": 30,
+        "y": 247,
+        "w": 1770,
+        "h": 258,
+        "lanes": [
+          [
+            "Kundenservice",
+            247,
+            129
+          ],
+          [
+            "Design",
+            376,
+            129
+          ]
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "k1",
+        "typ": "msgSend",
+        "txt": "Bestellung senden",
+        "x": 150,
+        "y": 95,
+        "w": 52,
+        "h": 52,
+        "pool": "Kundin"
+      },
+      {
+        "id": "c1",
+        "typ": "msgCatch",
+        "txt": "Bestellung empfangen",
+        "x": 480,
+        "y": 285,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "c2",
+        "typ": "task",
+        "txt": "Bestellung erfassen",
+        "x": 740,
+        "y": 282,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "c3",
+        "typ": "task",
+        "txt": "Motiv prüfen",
+        "x": 1100,
+        "y": 415,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "e1",
+        "typ": "end",
+        "txt": "Prüfung beendet",
+        "x": 1515,
+        "y": 416,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "k0",
+        "typ": "start",
+        "txt": "Bestellung fertig",
+        "x": 75,
+        "y": 95,
+        "w": 52,
+        "h": 52,
+        "pool": "Kundin"
+      },
+      {
+        "id": "c0",
+        "typ": "start",
+        "txt": "Bearbeitung beginnt",
+        "x": 380,
+        "y": 285,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      }
+    ],
+    "edges": [
+      {
+        "s": "k1",
+        "t": "c1",
+        "kind": "message",
+        "label": "Bestellung",
+        "points": []
+      },
+      {
+        "s": "c1",
+        "t": "c2",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "c2",
+        "t": "c3",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "c3",
+        "t": "e1",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "k0",
+        "t": "k1",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "c0",
+        "t": "c1",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      }
+    ]
+  },
+  "aufgabe-daten-ergaenzen": {
+    "w": 1840,
+    "h": 540,
+    "pools": [
+      {
+        "name": "CampusPrint",
+        "x": 30,
+        "y": 38,
+        "w": 1770,
+        "h": 350,
+        "lanes": [
+          [
+            "Kundenservice",
+            38,
+            175
+          ],
+          [
+            "Design",
+            213,
+            175
+          ]
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "s",
+        "typ": "start",
+        "txt": "Bestellung eingegangen",
+        "x": 125,
+        "y": 100,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "t1",
+        "typ": "task",
+        "txt": "Bestellung prüfen",
+        "x": 360,
+        "y": 93,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "t2",
+        "typ": "task",
+        "txt": "Freigabe dokumentieren",
+        "x": 785,
+        "y": 262,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "e",
+        "typ": "end",
+        "txt": "Freigabe gespeichert",
+        "x": 1250,
+        "y": 264,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      }
+    ],
+    "edges": [
+      {
+        "s": "s",
+        "t": "t1",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "t1",
+        "t": "t2",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "t2",
+        "t": "e",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      }
+    ]
+  },
+  "loesung-daten-ergaenzen": {
+    "w": 1840,
+    "h": 540,
+    "pools": [
+      {
+        "name": "CampusPrint",
+        "x": 30,
+        "y": 38,
+        "w": 1770,
+        "h": 350,
+        "lanes": [
+          [
+            "Kundenservice",
+            38,
+            175
+          ],
+          [
+            "Design",
+            213,
+            175
+          ]
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "s",
+        "typ": "start",
+        "txt": "Bestellung eingegangen",
+        "x": 125,
+        "y": 100,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "t1",
+        "typ": "task",
+        "txt": "Bestellung prüfen",
+        "x": 360,
+        "y": 93,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "t2",
+        "typ": "task",
+        "txt": "Freigabe dokumentieren",
+        "x": 785,
+        "y": 262,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "e",
+        "typ": "end",
+        "txt": "Freigabe gespeichert",
+        "x": 1250,
+        "y": 264,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "d1",
+        "typ": "data",
+        "txt": "Bestellung",
+        "x": 360,
+        "y": 238,
+        "w": 112,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "d2",
+        "typ": "data",
+        "txt": "Größenliste",
+        "x": 566,
+        "y": 238,
+        "w": 112,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "d3",
+        "typ": "data",
+        "txt": "Freigabeprotokoll",
+        "x": 1045,
+        "y": 387,
+        "w": 112,
+        "h": 65,
+        "pool": "CampusPrint"
+      }
+    ],
+    "edges": [
+      {
+        "s": "s",
+        "t": "t1",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "t1",
+        "t": "t2",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "t2",
+        "t": "e",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "d1",
+        "t": "t1",
+        "kind": "data",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "d2",
+        "t": "t1",
+        "kind": "data",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "t2",
+        "t": "d3",
+        "kind": "data",
+        "label": "",
+        "points": []
+      }
+    ]
+  },
+  "loesung-nachrichten": {
+    "w": 1840,
+    "h": 610,
+    "pools": [
+      {
+        "name": "Kundin",
+        "x": 30,
+        "y": 35,
+        "w": 1770,
+        "h": 215,
+        "lanes": []
+      },
+      {
+        "name": "CampusPrint",
+        "x": 30,
+        "y": 295,
+        "w": 1770,
+        "h": 260,
+        "lanes": [
+          [
+            "Kundenservice",
+            295,
+            260
+          ]
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "ks",
+        "typ": "start",
+        "txt": "Bestellung vorbereitet",
+        "x": 95,
+        "y": 100,
+        "w": 52,
+        "h": 52,
+        "pool": "Kundin"
+      },
+      {
+        "id": "k1",
+        "typ": "msgSend",
+        "txt": "Bestellung senden",
+        "x": 280,
+        "y": 101,
+        "w": 52,
+        "h": 52,
+        "pool": "Kundin"
+      },
+      {
+        "id": "k2",
+        "typ": "msgCatch",
+        "txt": "Rückfrage empfangen",
+        "x": 730,
+        "y": 101,
+        "w": 52,
+        "h": 52,
+        "pool": "Kundin"
+      },
+      {
+        "id": "k3",
+        "typ": "msgSend",
+        "txt": "Ergänzung senden",
+        "x": 1080,
+        "y": 101,
+        "w": 52,
+        "h": 52,
+        "pool": "Kundin"
+      },
+      {
+        "id": "ke",
+        "typ": "end",
+        "txt": "Antwort versendet",
+        "x": 1550,
+        "y": 101,
+        "w": 52,
+        "h": 52,
+        "pool": "Kundin"
+      },
+      {
+        "id": "c1",
+        "typ": "msgCatch",
+        "txt": "Bestellung empfangen",
+        "x": 280,
+        "y": 360,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "c2",
+        "typ": "task",
+        "txt": "Bestellung prüfen",
+        "x": 460,
+        "y": 356,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "c3",
+        "typ": "msgSend",
+        "txt": "Rückfrage senden",
+        "x": 730,
+        "y": 360,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "c4",
+        "typ": "msgCatch",
+        "txt": "Ergänzung empfangen",
+        "x": 1080,
+        "y": 360,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "c5",
+        "typ": "task",
+        "txt": "Bestellung fortführen",
+        "x": 1280,
+        "y": 354,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "ce",
+        "typ": "end",
+        "txt": "Bearbeitung fortgesetzt",
+        "x": 1570,
+        "y": 360,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "c0",
+        "typ": "start",
+        "txt": "Bearbeitung beginnt",
+        "x": 112,
+        "y": 360,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      }
+    ],
+    "edges": [
+      {
+        "s": "ks",
+        "t": "k1",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "k1",
+        "t": "k2",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "k2",
+        "t": "k3",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "k3",
+        "t": "ke",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "c1",
+        "t": "c2",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "c2",
+        "t": "c3",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "c3",
+        "t": "c4",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "c4",
+        "t": "c5",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "c5",
+        "t": "ce",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "k1",
+        "t": "c1",
+        "kind": "message",
+        "label": "Bestellung",
+        "points": []
+      },
+      {
+        "s": "c3",
+        "t": "k2",
+        "kind": "message",
+        "label": "Rückfrage",
+        "points": []
+      },
+      {
+        "s": "k3",
+        "t": "c4",
+        "kind": "message",
+        "label": "Ergänzung",
+        "points": []
+      },
+      {
+        "s": "c0",
+        "t": "c1",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      }
+    ]
+  },
+  "loesung-daten": {
+    "w": 1840,
+    "h": 490,
+    "pools": [
+      {
+        "name": "CampusPrint",
+        "x": 30,
+        "y": 40,
+        "w": 1770,
+        "h": 380,
+        "lanes": [
+          [
+            "Design",
+            40,
+            380
+          ]
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "s",
+        "typ": "start",
+        "txt": "Prüfung beginnt",
+        "x": 110,
+        "y": 206,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "t",
+        "typ": "task",
+        "txt": "Motiv prüfen",
+        "x": 725,
+        "y": 201,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "e",
+        "typ": "end",
+        "txt": "Prüfung abgeschlossen",
+        "x": 1520,
+        "y": 206,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "d1",
+        "typ": "data",
+        "txt": "Bestellung",
+        "x": 510,
+        "y": 90,
+        "w": 112,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "d2",
+        "typ": "data",
+        "txt": "Druckvorlage",
+        "x": 730,
+        "y": 90,
+        "w": 112,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "d3",
+        "typ": "data",
+        "txt": "Prüfprotokoll",
+        "x": 1070,
+        "y": 345,
+        "w": 112,
+        "h": 65,
+        "pool": "CampusPrint"
+      }
+    ],
+    "edges": [
+      {
+        "s": "s",
+        "t": "t",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "t",
+        "t": "e",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "d1",
+        "t": "t",
+        "kind": "data",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "d2",
+        "t": "t",
+        "kind": "data",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "t",
+        "t": "d3",
+        "kind": "data",
+        "label": "",
+        "points": []
+      }
+    ]
+  },
+  "loesung-terminierung": {
+    "w": 1840,
+    "h": 655,
+    "pools": [
+      {
+        "name": "CampusPrint",
+        "x": 30,
+        "y": 35,
+        "w": 1770,
+        "h": 555,
+        "lanes": [
+          [
+            "Design",
+            35,
+            240
+          ],
+          [
+            "Lager",
+            275,
+            315
+          ]
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "s",
+        "typ": "start",
+        "txt": "Auftrag freigegeben",
+        "x": 80,
+        "y": 115,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "split",
+        "typ": "and",
+        "txt": "",
+        "x": 240,
+        "y": 113,
+        "w": 64,
+        "h": 64,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "file",
+        "typ": "task",
+        "txt": "Druckdatei vorbereiten",
+        "x": 435,
+        "y": 111,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "stock",
+        "typ": "task",
+        "txt": "Material prüfen",
+        "x": 435,
+        "y": 356,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "x",
+        "typ": "xor",
+        "txt": "Artikel verfügbar?",
+        "x": 740,
+        "y": 356,
+        "w": 64,
+        "h": 64,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "cancel",
+        "typ": "task",
+        "txt": "Auftrag stornieren",
+        "x": 940,
+        "y": 468,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "stop",
+        "typ": "terminate",
+        "txt": "Auftrag vollständig beendet",
+        "x": 1240,
+        "y": 470,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "join",
+        "typ": "and",
+        "txt": "",
+        "x": 1165,
+        "y": 145,
+        "w": 64,
+        "h": 64,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "next",
+        "typ": "task",
+        "txt": "Druck starten",
+        "x": 1385,
+        "y": 143,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "end",
+        "typ": "end",
+        "txt": "Druck gestartet",
+        "x": 1645,
+        "y": 150,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      }
+    ],
+    "edges": [
+      {
+        "s": "s",
+        "t": "split",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "split",
+        "t": "file",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "split",
+        "t": "stock",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "stock",
+        "t": "x",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "x",
+        "t": "cancel",
+        "kind": "seq",
+        "label": "Nein",
+        "points": []
+      },
+      {
+        "s": "cancel",
+        "t": "stop",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "x",
+        "t": "join",
+        "kind": "seq",
+        "label": "Ja",
+        "points": []
+      },
+      {
+        "s": "file",
+        "t": "join",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "join",
+        "t": "next",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "next",
+        "t": "end",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      }
+    ]
+  },
+  "loesung-kundenauftrag": {
+    "w": 1840,
+    "h": 750,
+    "pools": [
+      {
+        "name": "Kundin",
+        "x": 30,
+        "y": 35,
+        "w": 1770,
+        "h": 190,
+        "lanes": []
+      },
+      {
+        "name": "CampusPrint",
+        "x": 30,
+        "y": 265,
+        "w": 1770,
+        "h": 410,
+        "lanes": [
+          [
+            "Kundenservice",
+            265,
+            185
+          ],
+          [
+            "Design",
+            450,
+            225
+          ]
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "ks",
+        "typ": "start",
+        "txt": "Bestellwunsch",
+        "x": 80,
+        "y": 97,
+        "w": 52,
+        "h": 52,
+        "pool": "Kundin"
+      },
+      {
+        "id": "k1",
+        "typ": "msgSend",
+        "txt": "Bestellung senden",
+        "x": 230,
+        "y": 101,
+        "w": 52,
+        "h": 52,
+        "pool": "Kundin"
+      },
+      {
+        "id": "k2",
+        "typ": "msgCatch",
+        "txt": "Rückfrage empfangen",
+        "x": 690,
+        "y": 103,
+        "w": 52,
+        "h": 52,
+        "pool": "Kundin"
+      },
+      {
+        "id": "k3",
+        "typ": "msgSend",
+        "txt": "Ergänzung senden",
+        "x": 970,
+        "y": 103,
+        "w": 52,
+        "h": 52,
+        "pool": "Kundin"
+      },
+      {
+        "id": "k4",
+        "typ": "msgCatch",
+        "txt": "Freigabe erhalten",
+        "x": 1550,
+        "y": 103,
+        "w": 52,
+        "h": 52,
+        "pool": "Kundin"
+      },
+      {
+        "id": "c1",
+        "typ": "msgCatch",
+        "txt": "Bestellung erhalten",
+        "x": 230,
+        "y": 335,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "c2",
+        "typ": "task",
+        "txt": "Angaben prüfen",
+        "x": 440,
+        "y": 328,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "cx",
+        "typ": "xor",
+        "txt": "Vollständig?",
+        "x": 675,
+        "y": 327,
+        "w": 64,
+        "h": 64,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "cq",
+        "typ": "msgSend",
+        "txt": "Rückfrage senden",
+        "x": 915,
+        "y": 332,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "cr",
+        "typ": "msgCatch",
+        "txt": "Ergänzung empfangen",
+        "x": 1165,
+        "y": 331,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "d1",
+        "typ": "task",
+        "txt": "Druckdatei prüfen",
+        "x": 900,
+        "y": 505,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "dx",
+        "typ": "xor",
+        "txt": "geeignet?",
+        "x": 1140,
+        "y": 505,
+        "w": 64,
+        "h": 64,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "dr",
+        "typ": "task",
+        "txt": "Datei überarbeiten",
+        "x": 1080,
+        "y": 592,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "done",
+        "typ": "msgSend",
+        "txt": "Freigabe senden",
+        "x": 1525,
+        "y": 505,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "c0",
+        "typ": "start",
+        "txt": "Bearbeitung beginnt",
+        "x": 90,
+        "y": 335,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "ke",
+        "typ": "end",
+        "txt": "Freigabe gelesen",
+        "x": 1730,
+        "y": 105,
+        "w": 52,
+        "h": 52,
+        "pool": "Kundin"
+      },
+      {
+        "id": "ce",
+        "typ": "end",
+        "txt": "Bearbeitung abgeschlossen",
+        "x": 1740,
+        "y": 505,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      }
+    ],
+    "edges": [
+      {
+        "s": "ks",
+        "t": "k1",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "k1",
+        "t": "k2",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "k2",
+        "t": "k3",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "k3",
+        "t": "k4",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "k1",
+        "t": "c1",
+        "kind": "message",
+        "label": "Bestellung",
+        "points": []
+      },
+      {
+        "s": "c1",
+        "t": "c2",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "c2",
+        "t": "cx",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "cx",
+        "t": "cq",
+        "kind": "seq",
+        "label": "Nein",
+        "points": []
+      },
+      {
+        "s": "cq",
+        "t": "cr",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "cq",
+        "t": "k2",
+        "kind": "message",
+        "label": "Rückfrage",
+        "points": []
+      },
+      {
+        "s": "k3",
+        "t": "cr",
+        "kind": "message",
+        "label": "Ergänzung",
+        "points": []
+      },
+      {
+        "s": "cr",
+        "t": "c2",
+        "kind": "seq",
+        "label": "erneut prüfen",
+        "points": [
+          [
+            1270,
+            406
+          ],
+          [
+            510,
+            406
+          ]
+        ]
+      },
+      {
+        "s": "cx",
+        "t": "d1",
+        "kind": "seq",
+        "label": "Ja",
+        "points": []
+      },
+      {
+        "s": "d1",
+        "t": "dx",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "dx",
+        "t": "dr",
+        "kind": "seq",
+        "label": "Nein",
+        "points": []
+      },
+      {
+        "s": "dr",
+        "t": "d1",
+        "kind": "seq",
+        "label": "erneut prüfen",
+        "points": [
+          [
+            1170,
+            650
+          ],
+          [
+            950,
+            650
+          ]
+        ]
+      },
+      {
+        "s": "dx",
+        "t": "done",
+        "kind": "seq",
+        "label": "Ja",
+        "points": []
+      },
+      {
+        "s": "done",
+        "t": "k4",
+        "kind": "message",
+        "label": "Freigabe",
+        "points": []
+      },
+      {
+        "s": "c0",
+        "t": "c1",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "k4",
+        "t": "ke",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "done",
+        "t": "ce",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      }
+    ]
+  },
+  "loesung-produktion": {
+    "w": 1840,
+    "h": 830,
+    "pools": [
+      {
+        "name": "CampusPrint",
+        "x": 30,
+        "y": 30,
+        "w": 1770,
+        "h": 740,
+        "lanes": [
+          [
+            "Kundenservice",
+            30,
+            160
+          ],
+          [
+            "Design",
+            190,
+            210
+          ],
+          [
+            "Lager",
+            400,
+            170
+          ],
+          [
+            "Produktion",
+            570,
+            200
+          ]
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "s",
+        "typ": "start",
+        "txt": "Bestellung erhalten",
+        "x": 80,
+        "y": 85,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "c",
+        "typ": "task",
+        "txt": "Bestellung prüfen",
+        "x": 220,
+        "y": 81,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "check",
+        "typ": "task",
+        "txt": "Logo prüfen",
+        "x": 460,
+        "y": 247,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "x",
+        "typ": "xor",
+        "txt": "geeignet?",
+        "x": 680,
+        "y": 248,
+        "w": 64,
+        "h": 64,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "rev",
+        "typ": "task",
+        "txt": "Logo überarbeiten",
+        "x": 645,
+        "y": 342,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "split",
+        "typ": "and",
+        "txt": "",
+        "x": 930,
+        "y": 249,
+        "w": 64,
+        "h": 64,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "file",
+        "typ": "task",
+        "txt": "Druckdatei erstellen",
+        "x": 1135,
+        "y": 247,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "stock",
+        "typ": "task",
+        "txt": "Trikots bereitstellen",
+        "x": 1135,
+        "y": 453,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "join",
+        "typ": "and",
+        "txt": "",
+        "x": 1400,
+        "y": 288,
+        "w": 64,
+        "h": 64,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "print",
+        "typ": "task",
+        "txt": "Produktion starten",
+        "x": 1515,
+        "y": 625,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "end",
+        "typ": "end",
+        "txt": "Produktion gestartet",
+        "x": 1705,
+        "y": 633,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "d1",
+        "typ": "data",
+        "txt": "Bestellung",
+        "x": 205,
+        "y": 215,
+        "w": 112,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "d2",
+        "typ": "data",
+        "txt": "Logo-Datei",
+        "x": 465,
+        "y": 359,
+        "w": 112,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "d3",
+        "typ": "data",
+        "txt": "Druckdatei",
+        "x": 1350,
+        "y": 90,
+        "w": 112,
+        "h": 65,
+        "pool": "CampusPrint"
+      }
+    ],
+    "edges": [
+      {
+        "s": "s",
+        "t": "c",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "c",
+        "t": "check",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "check",
+        "t": "x",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "x",
+        "t": "rev",
+        "kind": "seq",
+        "label": "Nein",
+        "points": []
+      },
+      {
+        "s": "rev",
+        "t": "check",
+        "kind": "seq",
+        "label": "zurück zur Prüfung",
+        "points": [
+          [
+            705,
+            387
+          ],
+          [
+            530,
+            387
+          ]
+        ]
+      },
+      {
+        "s": "x",
+        "t": "split",
+        "kind": "seq",
+        "label": "Ja",
+        "points": []
+      },
+      {
+        "s": "split",
+        "t": "file",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "split",
+        "t": "stock",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "file",
+        "t": "join",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "stock",
+        "t": "join",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "join",
+        "t": "print",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "print",
+        "t": "end",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "d1",
+        "t": "c",
+        "kind": "data",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "d2",
+        "t": "check",
+        "kind": "data",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "file",
+        "t": "d3",
+        "kind": "data",
+        "label": "",
+        "points": []
+      }
+    ]
+  },
+  "loesung-festival": {
+    "w": 2000,
+    "h": 1045,
+    "pools": [
+      {
+        "name": "Schule",
+        "x": 30,
+        "y": 25,
+        "w": 1940,
+        "h": 180,
+        "lanes": []
+      },
+      {
+        "name": "CampusPrint",
+        "x": 30,
+        "y": 250,
+        "w": 1940,
+        "h": 770,
+        "lanes": [
+          [
+            "Vertrieb",
+            250,
+            185
+          ],
+          [
+            "Design",
+            435,
+            275
+          ],
+          [
+            "Lager",
+            710,
+            145
+          ],
+          [
+            "Produktion",
+            855,
+            165
+          ]
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "ks0",
+        "typ": "start",
+        "txt": "Anfrage vorbereitet",
+        "x": 100,
+        "y": 90,
+        "w": 52,
+        "h": 52,
+        "pool": "Schule"
+      },
+      {
+        "id": "ks",
+        "typ": "msgSend",
+        "txt": "Anfrage senden",
+        "x": 230,
+        "y": 91,
+        "w": 52,
+        "h": 52,
+        "pool": "Schule"
+      },
+      {
+        "id": "kr",
+        "typ": "msgCatch",
+        "txt": "Rückfrage empfangen",
+        "x": 620,
+        "y": 91,
+        "w": 52,
+        "h": 52,
+        "pool": "Schule"
+      },
+      {
+        "id": "ka",
+        "typ": "msgSend",
+        "txt": "Ergänzung senden",
+        "x": 890,
+        "y": 91,
+        "w": 52,
+        "h": 52,
+        "pool": "Schule"
+      },
+      {
+        "id": "kf",
+        "typ": "msgCatch",
+        "txt": "Freigabe empfangen",
+        "x": 1785,
+        "y": 91,
+        "w": 52,
+        "h": 52,
+        "pool": "Schule"
+      },
+      {
+        "id": "ke",
+        "typ": "end",
+        "txt": "Freigabe erhalten",
+        "x": 1880,
+        "y": 91,
+        "w": 52,
+        "h": 52,
+        "pool": "Schule"
+      },
+      {
+        "id": "c0",
+        "typ": "start",
+        "txt": "Bearbeitung beginnt",
+        "x": 135,
+        "y": 307,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "s",
+        "typ": "msgCatch",
+        "txt": "Anfrage empfangen",
+        "x": 245,
+        "y": 307,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "c",
+        "typ": "task",
+        "txt": "Angaben prüfen",
+        "x": 365,
+        "y": 303,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "x",
+        "typ": "xor",
+        "txt": "Angaben vollständig?",
+        "x": 570,
+        "y": 303,
+        "w": 64,
+        "h": 64,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "ask",
+        "typ": "msgSend",
+        "txt": "Rückfrage senden",
+        "x": 790,
+        "y": 307,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "ans",
+        "typ": "msgCatch",
+        "txt": "Ergänzung erhalten",
+        "x": 1010,
+        "y": 307,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "split",
+        "typ": "and",
+        "txt": "",
+        "x": 610,
+        "y": 493,
+        "w": 64,
+        "h": 64,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "d",
+        "typ": "task",
+        "txt": "Motiv prüfen",
+        "x": 805,
+        "y": 493,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "dx",
+        "typ": "xor",
+        "txt": "Motiv geeignet?",
+        "x": 1010,
+        "y": 493,
+        "w": 64,
+        "h": 64,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "rev",
+        "typ": "task",
+        "txt": "Motiv korrigieren",
+        "x": 975,
+        "y": 616,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "file",
+        "typ": "task",
+        "txt": "Druckdatei erstellen",
+        "x": 1215,
+        "y": 493,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "stock",
+        "typ": "task",
+        "txt": "Bestand prüfen und Rohlinge bereitstellen",
+        "x": 975,
+        "y": 740,
+        "w": 195,
+        "h": 75,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "join",
+        "typ": "and",
+        "txt": "",
+        "x": 1460,
+        "y": 526,
+        "w": 64,
+        "h": 64,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "approval",
+        "typ": "task",
+        "txt": "Auftrag freigeben",
+        "x": 1580,
+        "y": 896,
+        "w": 152,
+        "h": 65,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "send",
+        "typ": "msgSend",
+        "txt": "Freigabe senden",
+        "x": 1790,
+        "y": 310,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      },
+      {
+        "id": "ce",
+        "typ": "end",
+        "txt": "Freigabe gesendet",
+        "x": 1890,
+        "y": 310,
+        "w": 52,
+        "h": 52,
+        "pool": "CampusPrint"
+      }
+    ],
+    "edges": [
+      {
+        "s": "ks0",
+        "t": "ks",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "ks",
+        "t": "kr",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "kr",
+        "t": "ka",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "ka",
+        "t": "kf",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "kf",
+        "t": "ke",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "ks",
+        "t": "s",
+        "kind": "message",
+        "label": "Anfrage",
+        "points": []
+      },
+      {
+        "s": "c0",
+        "t": "s",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "s",
+        "t": "c",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "c",
+        "t": "x",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "x",
+        "t": "ask",
+        "kind": "seq",
+        "label": "Nein",
+        "points": []
+      },
+      {
+        "s": "ask",
+        "t": "ans",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "ask",
+        "t": "kr",
+        "kind": "message",
+        "label": "Rückfrage",
+        "points": []
+      },
+      {
+        "s": "ka",
+        "t": "ans",
+        "kind": "message",
+        "label": "Ergänzung",
+        "points": []
+      },
+      {
+        "s": "ans",
+        "t": "c",
+        "kind": "seq",
+        "label": "erneut prüfen",
+        "points": [
+          [
+            1090,
+            412
+          ],
+          [
+            450,
+            412
+          ]
+        ]
+      },
+      {
+        "s": "x",
+        "t": "split",
+        "kind": "seq",
+        "label": "Ja",
+        "points": []
+      },
+      {
+        "s": "split",
+        "t": "d",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "split",
+        "t": "stock",
+        "kind": "seq",
+        "label": "",
+        "points": [
+          [
+            695,
+            690
+          ],
+          [
+            1073,
+            710
+          ]
+        ]
+      },
+      {
+        "s": "d",
+        "t": "dx",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "dx",
+        "t": "rev",
+        "kind": "seq",
+        "label": "Nein",
+        "points": [
+          [
+            1080,
+            597
+          ]
+        ]
+      },
+      {
+        "s": "rev",
+        "t": "d",
+        "kind": "seq",
+        "label": "erneut prüfen",
+        "points": [
+          [
+            1045,
+            700
+          ],
+          [
+            855,
+            700
+          ]
+        ]
+      },
+      {
+        "s": "dx",
+        "t": "file",
+        "kind": "seq",
+        "label": "Ja",
+        "points": []
+      },
+      {
+        "s": "file",
+        "t": "join",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "stock",
+        "t": "join",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "join",
+        "t": "approval",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "approval",
+        "t": "send",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "send",
+        "t": "ce",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "send",
+        "t": "kf",
+        "kind": "message",
+        "label": "Freigabe",
+        "points": []
+      }
+    ]
+  },
+  "loesung-bonus-foto": {
+    "w": 1840,
+    "h": 910,
+    "pools": [
+      {
+        "name": "Schulklasse",
+        "x": 30,
+        "y": 30,
+        "w": 1770,
+        "h": 180,
+        "lanes": []
+      },
+      {
+        "name": "Fotodruckerei",
+        "x": 30,
+        "y": 260,
+        "w": 1770,
+        "h": 580,
+        "lanes": [
+          [
+            "Auftragsannahme",
+            260,
+            170
+          ],
+          [
+            "Grafik",
+            430,
+            180
+          ],
+          [
+            "Produktion",
+            610,
+            230
+          ]
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "ks",
+        "typ": "msgSend",
+        "txt": "Datei senden",
+        "x": 160,
+        "y": 94,
+        "w": 52,
+        "h": 52,
+        "pool": "Schulklasse"
+      },
+      {
+        "id": "ka",
+        "typ": "msgCatch",
+        "txt": "Neue Datei angefordert",
+        "x": 665,
+        "y": 93,
+        "w": 52,
+        "h": 52,
+        "pool": "Schulklasse"
+      },
+      {
+        "id": "kb",
+        "typ": "msgSend",
+        "txt": "Korrigierte Datei senden",
+        "x": 920,
+        "y": 95,
+        "w": 52,
+        "h": 52,
+        "pool": "Schulklasse"
+      },
+      {
+        "id": "s",
+        "typ": "msgCatch",
+        "txt": "Datei empfangen",
+        "x": 160,
+        "y": 317,
+        "w": 52,
+        "h": 52,
+        "pool": "Fotodruckerei"
+      },
+      {
+        "id": "t",
+        "typ": "task",
+        "txt": "Datei prüfen",
+        "x": 410,
+        "y": 486,
+        "w": 152,
+        "h": 65,
+        "pool": "Fotodruckerei"
+      },
+      {
+        "id": "x",
+        "typ": "xor",
+        "txt": "Qualität ausreichend?",
+        "x": 645,
+        "y": 485,
+        "w": 64,
+        "h": 64,
+        "pool": "Fotodruckerei"
+      },
+      {
+        "id": "ask",
+        "typ": "msgSend",
+        "txt": "Neue Datei anfordern",
+        "x": 860,
+        "y": 319,
+        "w": 52,
+        "h": 52,
+        "pool": "Fotodruckerei"
+      },
+      {
+        "id": "get",
+        "typ": "msgCatch",
+        "txt": "Neue Datei empfangen",
+        "x": 1120,
+        "y": 319,
+        "w": 52,
+        "h": 52,
+        "pool": "Fotodruckerei"
+      },
+      {
+        "id": "split",
+        "typ": "and",
+        "txt": "",
+        "x": 935,
+        "y": 486,
+        "w": 64,
+        "h": 64,
+        "pool": "Fotodruckerei"
+      },
+      {
+        "id": "a",
+        "typ": "task",
+        "txt": "Material beschaffen",
+        "x": 1145,
+        "y": 670,
+        "w": 152,
+        "h": 65,
+        "pool": "Fotodruckerei"
+      },
+      {
+        "id": "b",
+        "typ": "task",
+        "txt": "Druck planen",
+        "x": 1145,
+        "y": 490,
+        "w": 152,
+        "h": 65,
+        "pool": "Fotodruckerei"
+      },
+      {
+        "id": "join",
+        "typ": "and",
+        "txt": "",
+        "x": 1415,
+        "y": 556,
+        "w": 64,
+        "h": 64,
+        "pool": "Fotodruckerei"
+      },
+      {
+        "id": "print",
+        "typ": "task",
+        "txt": "Produktion beginnen",
+        "x": 1560,
+        "y": 686,
+        "w": 152,
+        "h": 65,
+        "pool": "Fotodruckerei"
+      },
+      {
+        "id": "k0",
+        "typ": "start",
+        "txt": "Datei vorbereitet",
+        "x": 75,
+        "y": 95,
+        "w": 52,
+        "h": 52,
+        "pool": "Schulklasse"
+      },
+      {
+        "id": "c0",
+        "typ": "start",
+        "txt": "Auftrag beginnt",
+        "x": 75,
+        "y": 317,
+        "w": 52,
+        "h": 52,
+        "pool": "Fotodruckerei"
+      },
+      {
+        "id": "ke",
+        "typ": "end",
+        "txt": "Datei gesendet",
+        "x": 1650,
+        "y": 95,
+        "w": 52,
+        "h": 52,
+        "pool": "Schulklasse"
+      },
+      {
+        "id": "ce",
+        "typ": "end",
+        "txt": "Produktion gestartet",
+        "x": 1760,
+        "y": 690,
+        "w": 52,
+        "h": 52,
+        "pool": "Fotodruckerei"
+      }
+    ],
+    "edges": [
+      {
+        "s": "ks",
+        "t": "s",
+        "kind": "message",
+        "label": "Datei",
+        "points": []
+      },
+      {
+        "s": "s",
+        "t": "t",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "t",
+        "t": "x",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "x",
+        "t": "ask",
+        "kind": "seq",
+        "label": "Nein",
+        "points": []
+      },
+      {
+        "s": "ask",
+        "t": "ka",
+        "kind": "message",
+        "label": "Neuanforderung",
+        "points": []
+      },
+      {
+        "s": "ka",
+        "t": "kb",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "kb",
+        "t": "get",
+        "kind": "message",
+        "label": "neue Datei",
+        "points": []
+      },
+      {
+        "s": "ask",
+        "t": "get",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "get",
+        "t": "t",
+        "kind": "seq",
+        "label": "erneut prüfen",
+        "points": [
+          [
+            1210,
+            412
+          ],
+          [
+            490,
+            412
+          ]
+        ]
+      },
+      {
+        "s": "x",
+        "t": "split",
+        "kind": "seq",
+        "label": "Ja",
+        "points": []
+      },
+      {
+        "s": "split",
+        "t": "a",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "split",
+        "t": "b",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "a",
+        "t": "join",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "b",
+        "t": "join",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "join",
+        "t": "print",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "k0",
+        "t": "ks",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "ks",
+        "t": "ka",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "ka",
+        "t": "kb",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "kb",
+        "t": "ke",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "c0",
+        "t": "s",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "print",
+        "t": "ce",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      }
+    ]
+  },
+  "loesung-test-ue4": {
+    "w": 1840,
+    "h": 940,
+    "pools": [
+      {
+        "name": "Schulfirma",
+        "x": 30,
+        "y": 28,
+        "w": 1770,
+        "h": 185,
+        "lanes": []
+      },
+      {
+        "name": "Druckerei",
+        "x": 30,
+        "y": 265,
+        "w": 1770,
+        "h": 610,
+        "lanes": [
+          [
+            "Kundenservice",
+            265,
+            160
+          ],
+          [
+            "Design",
+            425,
+            190
+          ],
+          [
+            "Lager",
+            615,
+            135
+          ],
+          [
+            "Produktion",
+            750,
+            125
+          ]
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "ks",
+        "typ": "msgSend",
+        "txt": "Bestellung senden",
+        "x": 160,
+        "y": 95,
+        "w": 52,
+        "h": 52,
+        "pool": "Schulfirma"
+      },
+      {
+        "id": "kb",
+        "typ": "msgCatch",
+        "txt": "Korrekturwunsch empfangen",
+        "x": 660,
+        "y": 97,
+        "w": 52,
+        "h": 52,
+        "pool": "Schulfirma"
+      },
+      {
+        "id": "ka",
+        "typ": "msgSend",
+        "txt": "Neue Datei senden",
+        "x": 915,
+        "y": 97,
+        "w": 52,
+        "h": 52,
+        "pool": "Schulfirma"
+      },
+      {
+        "id": "kf",
+        "typ": "msgCatch",
+        "txt": "Freigabe erhalten",
+        "x": 1610,
+        "y": 97,
+        "w": 52,
+        "h": 52,
+        "pool": "Schulfirma"
+      },
+      {
+        "id": "s",
+        "typ": "msgCatch",
+        "txt": "Bestellung empfangen",
+        "x": 170,
+        "y": 320,
+        "w": 52,
+        "h": 52,
+        "pool": "Druckerei"
+      },
+      {
+        "id": "t",
+        "typ": "task",
+        "txt": "Druckdatei prüfen",
+        "x": 395,
+        "y": 487,
+        "w": 152,
+        "h": 65,
+        "pool": "Druckerei"
+      },
+      {
+        "id": "x",
+        "typ": "xor",
+        "txt": "geeignet?",
+        "x": 640,
+        "y": 488,
+        "w": 64,
+        "h": 64,
+        "pool": "Druckerei"
+      },
+      {
+        "id": "req",
+        "typ": "msgSend",
+        "txt": "Korrektur anfordern",
+        "x": 810,
+        "y": 326,
+        "w": 52,
+        "h": 52,
+        "pool": "Druckerei"
+      },
+      {
+        "id": "ans",
+        "typ": "msgCatch",
+        "txt": "Neue Datei erhalten",
+        "x": 1050,
+        "y": 324,
+        "w": 52,
+        "h": 52,
+        "pool": "Druckerei"
+      },
+      {
+        "id": "split",
+        "typ": "and",
+        "txt": "",
+        "x": 930,
+        "y": 490,
+        "w": 64,
+        "h": 64,
+        "pool": "Druckerei"
+      },
+      {
+        "id": "d",
+        "typ": "task",
+        "txt": "Druck vorbereiten",
+        "x": 1120,
+        "y": 489,
+        "w": 152,
+        "h": 65,
+        "pool": "Druckerei"
+      },
+      {
+        "id": "l",
+        "typ": "task",
+        "txt": "Material bereitstellen",
+        "x": 1120,
+        "y": 672,
+        "w": 152,
+        "h": 65,
+        "pool": "Druckerei"
+      },
+      {
+        "id": "join",
+        "typ": "and",
+        "txt": "",
+        "x": 1400,
+        "y": 537,
+        "w": 64,
+        "h": 64,
+        "pool": "Druckerei"
+      },
+      {
+        "id": "p",
+        "typ": "task",
+        "txt": "Produktion starten",
+        "x": 1510,
+        "y": 787,
+        "w": 152,
+        "h": 65,
+        "pool": "Druckerei"
+      },
+      {
+        "id": "send",
+        "typ": "msgSend",
+        "txt": "Freigabe senden",
+        "x": 1630,
+        "y": 316,
+        "w": 52,
+        "h": 52,
+        "pool": "Druckerei"
+      },
+      {
+        "id": "k0",
+        "typ": "start",
+        "txt": "Auftrag vorbereitet",
+        "x": 65,
+        "y": 95,
+        "w": 52,
+        "h": 52,
+        "pool": "Schulfirma"
+      },
+      {
+        "id": "c0",
+        "typ": "start",
+        "txt": "Bearbeitung beginnt",
+        "x": 75,
+        "y": 320,
+        "w": 52,
+        "h": 52,
+        "pool": "Druckerei"
+      },
+      {
+        "id": "ke",
+        "typ": "end",
+        "txt": "Bestätigung erhalten",
+        "x": 1760,
+        "y": 97,
+        "w": 52,
+        "h": 52,
+        "pool": "Schulfirma"
+      },
+      {
+        "id": "ce",
+        "typ": "end",
+        "txt": "Auftrag gestartet",
+        "x": 1760,
+        "y": 316,
+        "w": 52,
+        "h": 52,
+        "pool": "Druckerei"
+      }
+    ],
+    "edges": [
+      {
+        "s": "ks",
+        "t": "s",
+        "kind": "message",
+        "label": "Bestellung",
+        "points": []
+      },
+      {
+        "s": "s",
+        "t": "t",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "t",
+        "t": "x",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "x",
+        "t": "req",
+        "kind": "seq",
+        "label": "Nein",
+        "points": []
+      },
+      {
+        "s": "req",
+        "t": "kb",
+        "kind": "message",
+        "label": "Korrekturwunsch",
+        "points": []
+      },
+      {
+        "s": "kb",
+        "t": "ka",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "ka",
+        "t": "ans",
+        "kind": "message",
+        "label": "korrigierte Datei",
+        "points": []
+      },
+      {
+        "s": "req",
+        "t": "ans",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "ans",
+        "t": "t",
+        "kind": "seq",
+        "label": "neu prüfen",
+        "points": [
+          [
+            1140,
+            420
+          ],
+          [
+            475,
+            420
+          ]
+        ]
+      },
+      {
+        "s": "x",
+        "t": "split",
+        "kind": "seq",
+        "label": "Ja",
+        "points": []
+      },
+      {
+        "s": "split",
+        "t": "d",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "split",
+        "t": "l",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "d",
+        "t": "join",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "l",
+        "t": "join",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "join",
+        "t": "p",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "p",
+        "t": "send",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "send",
+        "t": "kf",
+        "kind": "message",
+        "label": "Freigabe",
+        "points": []
+      },
+      {
+        "s": "k0",
+        "t": "ks",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "ks",
+        "t": "kb",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "kb",
+        "t": "ka",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "ka",
+        "t": "kf",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "kf",
+        "t": "ke",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "c0",
+        "t": "s",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      },
+      {
+        "s": "send",
+        "t": "ce",
+        "kind": "seq",
+        "label": "",
+        "points": []
+      }
+    ]
+  }
+}
