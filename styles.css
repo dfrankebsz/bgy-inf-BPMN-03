@@ -72,3 +72,17 @@
 .home-case-preview img{display:block;width:100%;height:215px;object-fit:cover;border-radius:13px}
 .home-case-preview h2{font-size:22px;margin:10px 0}.home-case-preview p{font-size:13px;color:#50617d;margin:0 0 14px}
 @media(max-width:720px){.home-case-preview{grid-template-columns:1fr}.home-case-preview img{height:190px}}
+
+/* UE 4 V2: Hinweise, WR-Transfer, fachliche Selbstkontrolle und vergrößerbare Lösungen */
+.task-hint{margin:12px 0;padding:11px 14px;border:1px solid #c5d6ef;border-radius:12px;background:#f4f8ff;color:#243956}
+.task-hint summary{cursor:pointer;font-size:14px;font-weight:800;min-height:28px;display:list-item;line-height:1.75}
+.task-hint p{font-size:14px;line-height:1.6;margin:8px 0 2px}
+.wr-bridge{background:#f5f9ff;border:1px solid #b9d1ec;border-left:5px solid #537cad;padding:17px 19px;margin:17px 0;border-radius:13px}
+.wr-bridge h3{margin:0 0 8px;font-size:17px;color:#213b63}.wr-bridge p{font-size:14px;line-height:1.6;margin:8px 0}
+.model-check{border:1px solid #d4dfef;border-radius:12px;background:#f9fbff;padding:14px 18px;margin:15px 0}
+.model-check legend{font-weight:800;color:#24395a;font-size:14px;padding:0 5px}
+.model-check .checkline{display:flex;align-items:flex-start;gap:11px;margin:11px 0;font-size:13px;line-height:1.55;cursor:pointer}
+.model-check .checkline input{width:20px;height:20px;flex-shrink:0;accent-color:#218a7b;margin-top:1px}
+.diagram-links{display:flex;flex-wrap:wrap;gap:14px;margin:9px 0}.diagram-links a{font-size:13px;word-break:break-word}
+.drawio-panel,.solution-box{overflow-wrap:anywhere}.drawio-panel img,.solution-figure img{max-height:520px;object-fit:contain}
+@media (max-width:680px){.model-check .checkline{font-size:14px}.task-hint summary{font-size:15px}.wr-bridge{padding:14px}}

@@ -1,55 +1,60 @@
-# BPMN-Labor – Unterrichtseinheit 4
+# BPMN-Labor UE 4 · V2 · WR-optimiert
 
-Eigenständiger digitaler Lernkurs für Informatik, Klasse 11 am Beruflichen Gymnasium.
+**Eigenständiger digitaler Lernkurs für Informatik, Klasse 11, Berufliches Gymnasium.**
+
+Der Kurs baut auf UE 2 (Grundelemente und XOR) und UE 3 (AND-Parallelität, Rückführung) auf. Er ergänzt die Zusammenarbeit in Pools/Lanes, Nachrichten zwischen Beteiligten, Datenobjekte und die Unterscheidung zwischen normalem Endereignis und Terminierung. Die spätere WR-Unterrichtsreihe *Betriebliche Grundfunktionen → Betriebliche Prozesse → Prozessverbesserung* wird bei den Fallbeispielen berücksichtigt.
 
 ## Inhalt
 
-- **Kapitel 1:** Pools, Lanes und Zuständigkeiten (5 reguläre Aufgaben)
-- **Kapitel 2:** Nachrichtenfluss, sendendes und empfangendes Nachrichten-Zwischenereignis (8 Aufgaben)
+- **Kapitel 1:** Pools, Lanes und Zuständigkeiten (5 Aufgaben)
+- **Kapitel 2:** Nachrichtenfluss und Senden/Empfangen (8 Aufgaben)
 - **Kapitel 3:** Datenobjekte und Datenassoziationen (6 Aufgaben)
-- **Kapitel 4:** Normales Endereignis und Terminierungs-Endereignis (7 Aufgaben)
-- **Kapitel 5:** BPMN-Werkstatt in draw.io mit eigenständigem Modellieren aus Beschreibungstexten (10 Aufgaben)
-- **Zusätzlich:** Vier Bonusmissionen, zehn Testaufgaben, Kompetenzcheckliste.
+- **Kapitel 4:** Normales Ende und Terminierungs-Endereignis (7 Aufgaben)
+- **Kapitel 5:** BPMN-Werkstatt, selbstständige Modellierung (10 Aufgaben)
+- **Zusätzlich:** vier Bonusmissionen, zehn Testaufgaben, Kompetenzcheckliste, Hinweise und WR-Transfer in jedem Kapitel.
 
-Die BPMN-Syntaxlegende enthält **sämtliche Elemente aus UE 2, UE 3 und UE 4**. Für UE 5 sind keine weiteren neuen Symbole vorgesehen. Der Kurs führt einen fiktiven Hoodie-Fall bei CampusPrint fort.
+Die abschließende Modellierungsaufgabe **w10** kombiniert zwei Pools, interne Lanes, Nachrichten, zwei XOR-Entscheidungen, eine Rückschleife sowie **eine** AND-Aufspaltung/-Zusammenführung. Sie hat einen klaren Bezug zum späteren WR-Teamprozess mit parallel bearbeiteten Zuständigkeiten. Aufgabe w8 verwendet einheitliche Kunden-/Abteilungsbezeichnungen.
 
-## Installation mit GitHub und Netlify
+## Neu in V2 (05.12.2026)
 
-1. ZIP entpacken. In GitHub ein **neues Repository** anlegen und **den Inhalt des Projektordners** hochladen (also `index.html`, `app.js`, `course-data.js`, `netlify.toml`, `package.json`, `assets/`, `netlify/`, `scripts/`, `tests/`, `README.md`).
-2. In Netlify über **Add new project → Import an existing project** das GitHub-Repository auswählen.
-3. Die `netlify.toml` definiert Build-Befehl `npm run build`, Publish-Verzeichnis `dist` und Functions-Ordner `netlify/functions`. Auf Node.js >=22.13 achten.
-4. In **Site configuration → Environment variables** die Variable `TEACHER_ACCESS_CODE` mit **mindestens 12 Zeichen** anlegen. Dieser Code darf nicht in GitHub eingetragen werden. Änderungen an Umgebungsvariablen erfordern einen neuen Deploy.
-5. Site deployen; auf der veröffentlichten URL als Lehrkraft mit Klasse, Nickname, Passwort und dem Lehrercode registrieren. Die Schüler registrieren sich mit derselben Klassenbezeichnung und eigenem Nickname + Passwort.
-6. **Live-Test:** Lehrerregistrierung, Schüleranmeldung, Fortschritt auf zwei Geräten, Lehrer-Dashboard, Passwortreset und PDF-Portfolio auf der veröffentlichten Website prüfen.
+- Aufgaben und Musterdiagramme fachlich konsolidiert, insbesondere **w10**, **w8**, **m7** und Symbolzuordnung **r3**.
+- Einige Auswahlalternativen sind weniger offensichtlich, bleiben aber eindeutig bewertbar.
+- **Alle 50 Aufgaben** haben freiwillige, aufgabenspezifische Hinweise.
+- Eigene Draw.io-Diagramme: vierteilige fachliche **Selbstkontrolle**, danach freiwillige Selbsteinschätzung; **keine** automatische Bewertung des Diagramms.
+- Musterdiagramme als SVG (Vollansicht), PNG und bearbeitbare Draw.io-Datei verfügbar.
+- Kapitelbeispiele greifen Einkauf, Vertrieb, Personal, Buchhaltung, Produktion und QM sowie Großauftrag und Reklamation aus WR auf.
+- Bestehende **Aufgaben-IDs, Benutzerverwaltung, Fortschrittsdaten** und Netlify-Blobs-Namen unverändert. Geänderte Aufgaben sollten neu bearbeitet werden.
 
-**Kein Supabase und kein SQL-Editor.** Die Speicherung erfolgt über **Netlify Functions + Netlify Blobs**. Eine allgemeine `AUTH`-Umgebungsvariable wird nicht benötigt; der Lehrercode ist das einzige zum Einrichten erforderliche Geheimnis. Nutzerpasswörter werden mit Scrypt und Salt gehasht. Sitzungen verwenden HttpOnly-/Secure-Cookies.
+Details und Testgrenzen: `UE4_V2_Qualitaetsbericht.md`.
 
-**Wichtig:** UE 4 besitzt eigene Blobs-Speicher (`bpmn-ue4-*`) und ein eigenes Sitzungscookie. Bei einer separaten Netlify-Site werden Konten und Ergebnisse aus UE 2 und 3 nicht automatisch übernommen.
+## Deployment (GitHub & Netlify)
 
-## Arbeiten mit draw.io
+1. Das ZIP entpacken und **seinen Inhalt** (also `index.html`, `app.js`, `course-data.js`, `styles.css`, `assets/`, `netlify/`, `scripts/`, `tests/`, `netlify.toml` usw.) in das bestehende **UE-4-Repository** übernehmen.
+2. Das GitHub-Repository in Netlify deployen. Die Konfiguration definiert `npm run build`, Publish-Ordner `dist` und `netlify/functions`.
+3. Netlify-Variable **`TEACHER_ACCESS_CODE`** mit **mindestens 12 Zeichen** setzen. Den Code nicht in GitHub hochladen.
+4. Als Lehrkraft und mit zwei Schüler-Testkonten Login, Lernstand, Fortschritt, Passwortreset, Lehrer-Dashboard und PDF-Portfolio prüfen. Die Darstellung auf einem Schul-PC und Smartphone testen.
+5. **Nicht** über UE-2- oder UE-3-Sites deployen. Ihre Speicher sind getrennt. Vor einem Update der UE-4-Site Backup erstellen.
 
-- **Keine Uploads:** Die Schülerinnen und Schüler zeichnen auf ihren Geräten und speichern ihre `.drawio`-Dateien lokal.
-- **Bearbeitbare Vorlagen:** Nur bei Korrektur-/Ergänzungsaufgaben können `.drawio`-Dateien direkt an der Aufgabe heruntergeladen und in draw.io geöffnet werden.
-- **Eigenständige Fälle:** Bei komplexen Textaufgaben wird eine eigene Zeichnung ohne Startvorlage verlangt.
-- **Musterlösung:** Nach einer Rückfrage wird eine Musterbeschreibung und ein bearbeitbares Beispiel-Diagramm angeboten. Die Lernenden vergleichen und bewerten ihre Arbeit selbst.
-- **PDF-Portfolio:** Dokumentiert die bisher bearbeiteten Aufgaben, eingegebenen Antworten und die Selbstbewertungen – **keine Diagrammdateien oder Screenshots**.
+Node.js >=22.13 ist erforderlich. Im Gastmodus bleiben Antworten lokal, angemeldete Konten speichern sie über Netlify Functions und Blobs. Es ist kein SQL-Editor/Supabase erforderlich.
 
-## Testbefehle
+## Üben und Muster vergleichen
+
+Die Lernenden können die vorbereiteten Symbole per Drag-and-drop oder über Auswahllisten zuordnen. In Draw.io-Aufgaben wird das Diagramm selbstständig in `https://app.diagrams.net/` erstellt; Diagrammdateien werden nicht in den Kurs hochgeladen. Die Musterlösung wird nach einer Bestätigung angezeigt. Der vierteilige Selbstcheck erhöht die Verbindlichkeit, kann aber keine automatisch geprüfte Zeichnung ersetzen.
+
+## Lokale Befehle
 
 ```sh
 npm install
-npm test
 npm run check
+npm test
 npm run build
 node scripts/render-smoke.mjs
 ```
 
-Die vorhandenen Tests prüfen Aufgaben, Lösungsschlüssel, Vorlagen, Seitendarstellung und simulierte Serverfunktionen. Vor dem Schulbetrieb ist ein **produktiver Live-Test in Netlify** notwendig; lokal simulierte Funktionen ersetzen keinen Live-Test der Blob-Speicherung und des PDF-Exports.
+Das generative Diagrammskript `scripts/generate-diagrams-ue4.py` erzeugt die editierbaren Muster und SVG/PNG-Dateien und schreibt die geprüfte Graphspezifikation in `tests/diagram-specs.json`.
 
 ## Datenschutz und Quellen
 
-Bei Registrierung werden ein pseudonymer Nickname, eine Klassenkennung, ein Passwort-Hash und Lernfortschritte gespeichert. Das Lehrerkonto kann Ergebnisse innerhalb seiner Klasse ansehen, löschen und Passwörter zurücksetzen. Eine schulische Datenschutzprüfung und geeignete Informationen für Lernende sind vor der Veröffentlichung erforderlich.
+Bei Anmeldung werden Klassenkennung, pseudonymer Nickname, Passwort-Hash und Lernstand auf Netlify Blobs gespeichert. Die Lehrkraft kann nur Schülerkonten ihrer Klasse verwalten. Die schulischen Datenschutzpflichten sind vor Veröffentlichung zu klären. Keine privaten E-Mail-Adressen oder Klarnamen erforderlich.
 
-Fachliche Grundlagen: BPMN 2.0.2, Object Management Group, und die vorliegenden Lehrplanpassagen zur Modellierung von Geschäftsprozessen. Für didaktische Beispiele sind die Unternehmen, Bestellungen und Abläufe bewusst fiktiv. Das eingebundene BPMN-Video dient als punktuelle Ergänzung, seine Beispiele werden nicht ungeprüft übernommen.
-
-Die KI-Kennzeichnung im Footer nennt ChatGPT (GPT-6) und weist darauf hin, dass die fachliche Schlussprüfung und Freigabe durch die Lehrkraft vor dem produktiven Einsatz erfolgen müssen.
+Syntaxgrundlage: Object Management Group, BPMN 2.0.2. Bezug zu WR: die bereitgestellten Schulskripte *Betriebliche Grundfunktionen*, *Betriebliche Prozesse* und *Prozessverbesserung* (Dezember 2026). Die zugrunde gelegten Kundenaufträge sind fiktive didaktische Beispiele.

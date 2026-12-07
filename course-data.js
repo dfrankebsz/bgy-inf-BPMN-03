@@ -1,8 +1,8 @@
 /* BPMN-Labor UE 4 – Prozessbeteiligte, Nachrichten, Daten und Terminierung.
  * Die Definitionen ergänzen UE 2/3; UE 5 führt keine weitere Syntax ein. */
-export const COURSE_VERSION='2026-11-24-ue4-v1';
+export const COURSE_VERSION='2026-12-05-ue4-v2-wr';
 export const COURSE_TITLE='BPMN-Labor · UE 4 · Zusammenarbeit und Informationen';
-export const STORY='CampusPrint ist ein fiktives Unternehmen, das Abschluss-Hoodies für Schulklassen herstellt. In dieser Einheit verfolgen Sie, wie Kunden, Kundenservice, Design, Lager und Produktion zusammenarbeiten. Dabei modellieren Sie Verantwortlichkeiten, Nachrichten, Daten und den Abschluss eines Prozesses.';
+export const STORY='CampusPrint ist ein fiktives Unternehmen, das Hoodies für Schulklassen produziert. In der Wirtschaftslehre haben Sie Einkauf, Vertrieb, Personal, Buchhaltung sowie Produktion und Qualitätsmanagement kennengelernt. In UE 4 lernen Sie, wie Sie die Zusammenarbeit im BPMN-Modell korrekt darstellen: interne Zuständigkeiten, Nachrichten an Kunden und Lieferanten sowie wichtige Dokumente. Später nutzen Sie dieses Wissen für zwei abteilungsübergreifende Teamprozesse.';
 export const CHAPTERS=[
 {id:'roles',icon:'🏢',short:'Pools und Lanes',title:'1 · Wer übernimmt welche Aufgabe?',lead:'Stellen Sie Prozessbeteiligte und Verantwortlichkeiten mit Pools und Lanes dar.',visual:'intro',videos:[[354,393,'Pools und Lanes: Sehen Sie, wie Beteiligte und Zuständigkeiten angeordnet werden.']],cards:[
 {title:'Warum benötigen wir Pools und Lanes?',icon:'🧩',body:'Ein Prozessmodell zeigt nicht nur, <strong>was</strong> passiert, sondern auch <strong>wer</strong> dafür verantwortlich ist. Diese Zuordnung macht Übergaben und mögliche Missverständnisse sichtbar.',example:'Der Kundenservice nimmt die Bestellung an; das Designteam prüft das Motiv; das Lager kontrolliert die Bestände.'},
@@ -148,3 +148,77 @@ export function earnedXp(p){return ALL_TASKS.reduce((n,t)=>n+(p.answers?.[t.id]?
 export function wallet(p){return Math.max(0,earnedXp(p)-SHOP.filter(x=>p.owned?.includes(x.id)).reduce((n,x)=>n+x.price,0));}
 export function completedCount(p){return TASKS.filter(t=>p.answers?.[t.id]?.correct).length;}
 export function newProgress(){return {answers:{},owned:[],appearance:{avatar:'default',pet:null,outfit:null},skills:{},lastChapter:'roles',updatedAt:null};}
+
+// UE 4 V2 – aufgabenspezifische Hinweise und präzisere Texte für Klasse 11.
+// Die IDs und die Login-/Fortschrittslogik bleiben unverändert.
+const revision = Object.fromEntries(ALL_TASKS.map(t=>[t.id,t]));
+function revise(id,patch){Object.assign(revision[id],patch)}
+revise('r1',{options:['Lane innerhalb eines Unternehmenspools','Eigener Pool für jede interne Abteilung','Datenobjekt mit dem Abteilungsnamen','Nachrichtenfluss innerhalb des Pools'],correct:0});
+revise('r3',{prompt:'Ordnen Sie den vier Angaben die passenden BPMN-Bausteine zu. Zwei der fünf angebotenen Symbolarten werden nicht benötigt.'});
+revise('m1',{options:['Gestrichelte Linie mit offenem Pfeil zwischen zwei Lanes desselben Pools','Gestrichelte Linie mit offenem Pfeil und kleinem Kreis am Anfang zwischen verschiedenen Pools','Durchgezogener Pfeil zwischen den Pools von Kunde und Unternehmen','Gepunktete Datenassoziation zwischen Datenobjekt und Task'],correct:1});
+revise('m7',{prompt:'CampusPrint bearbeitet eine Kundenanfrage: Der Vertrieb übergibt die Angaben intern an den Einkauf. Anschließend fragt der Einkauf einen externen Lieferanten nach einem Angebot. Ein Mitschüler zeichnet beide Übergaben als Nachrichtenflüsse. Erklären Sie, welche Verbindung jeweils richtig ist und warum.',solution:'Vom Vertrieb zum Einkauf handelt es sich um eine interne Übergabe zwischen Lanes desselben CampusPrint-Pools: Sequenzfluss, nicht Nachrichtenfluss. Die Anfrage an den externen Lieferanten überschreitet dagegen die Pool-Grenze. Dafür zeichnet man einen Nachrichtenfluss zu einem eigenen Lieferantenpool; im CampusPrint-Prozess kann dafür ein sendendes Nachrichten-Zwischenereignis genutzt werden.'});
+revise('w1',{options:['Nachrichtenfluss zwischen dem Kundenpool und dem CampusPrint-Pool','Sequenzfluss zwischen den beiden Pools','Datenassoziation als Ersatz für die Nachricht','Sequenzfluss zwischen den Lanes Vertrieb und Einkauf'],correct:0});
+revise('w8',{prompt:'DRAW.IO – Kundenrückfrage: Eine Kundin bestellt Abschluss-Shirts bei CampusPrint. Die Angaben sind zunächst unvollständig. Der Kundenservice fordert fehlende Größen an und wartet auf die Antwort. Danach übergibt er die vollständige Bestellung intern an das Designteam. Dort wird die Motivdatei geprüft; bei Fehlern wird sie korrigiert und erneut geprüft. Nach der Freigabe informiert der Vertrieb die Schulklasse. Modellieren Sie Kundin und CampusPrint als zwei Pools und innerhalb von CampusPrint die Lanes Kundenservice und Design. Verwenden Sie Nachrichtenfluss nur zwischen Pools.',solution:'Zwei Pools: „Kundin“ und „CampusPrint“; in CampusPrint die Lanes „Kundenservice“ und „Design“. Die Kundin sendet die Bestellung. Der Kundenservice empfängt sie, prüft die Angaben, sendet eine Rückfrage, empfängt die Ergänzung und übergibt intern per Sequenzfluss an Design. Das Design prüft die Motivdatei; ein XOR führt bei Fehlern zu Korrektur und erneuter Prüfung. Nach der Freigabe wird die Kundin über einen Nachrichtenfluss informiert. Kein Sequenzfluss über Pool-Grenzen.'});
+revise('w10',{prompt:'DRAW.IO – Abschlussfall: Eine Schule bestellt 150 Festival-Shirts bei CampusPrint. Die erste Anfrage enthält noch nicht alle Angaben. Der Vertrieb empfängt die Anfrage und prüft die Angaben. Fehlen Angaben, fordert er diese bei der Schule an, wartet auf eine Antwort und prüft erneut. Sobald alles vollständig ist, starten Design und Lager parallel: Das Design prüft das Motiv. Ist es fehlerhaft, wird es korrigiert und erneut geprüft. Bei Freigabe erstellt das Design die Druckdatei. Das Lager prüft gleichzeitig den Bestand an passenden Rohlingen und stellt die benötigte Menge bereit. Erst wenn die Druckdatei erstellt und das Material bereitgestellt ist, kann die Produktion den Auftrag freigeben. Der Vertrieb informiert die Schule. Modellieren Sie den Ablauf mit zwei Pools, passenden Lanes, Nachrichten, zwei XOR-Prüfungen, einer Schleife und einer AND-Aufspaltung mit Zusammenführung. Es sind nicht zwei AND-Aufspaltungen nötig.',solution:'Zwei Pools (Schule und CampusPrint). CampusPrint besitzt die Lanes Vertrieb, Design, Lager und Produktion. Die Schule sendet eine Anfrage. Der Vertrieb empfängt und prüft sie. Fehlende Angaben führen über ein XOR zu Rückfrage, Nachrichteneingang und erneuter Prüfung. Danach startet ein AND zwei Zweige: (1) Design prüft das Motiv; ein XOR führt bei Fehlern über Motivkorrektur zur erneuten Prüfung, bei Freigabe zur Druckdatei; (2) das Lager prüft den Bestand und stellt Rohlinge bereit. Ein AND-Join wartet auf beide Ergebnisse. Erst anschließend gibt die Produktion den Auftrag frei, und der Vertrieb versendet die Freigabe als Nachricht an die Schule. Sequenzflüsse bleiben innerhalb von CampusPrint, Nachrichtenflüsse überschreiten die Pool-Grenze.'});
+revise('t1',{options:['Eine Lane im CampusPrint-Pool','Ein Pool, weil Lager eine eigenständige Abteilung ist','Ein Nachrichtenfluss mit der Beschriftung „Lager“','Ein Datenobjekt als Zuständigkeitsnachweis'],correct:0});
+revise('t3',{options:['Doppelter Kreis mit ungefülltem Briefumschlag','Doppelter Kreis mit ausgefülltem Briefumschlag','Einfacher Kreis mit leerem Briefumschlag','Gestrichelter Pfeil mit offener Spitze'],correct:0});
+const TASK_HINTS={
+ r1:'Unterscheiden Sie die eigenständige Firma vom Bereich innerhalb dieser Firma.',
+ r2:'Überlegen Sie: Wer beantwortet Kundenfragen, wer kontrolliert das Motiv und wer arbeitet mit Rohlingen?',
+ r3:'Ein Pool umfasst den gesamten Prozessbeteiligten. Eine Lane beschreibt eine interne Rolle, ein Task die konkrete Tätigkeit.',
+ r4:'Prüfen Sie bei jeder Aussage, ob sie eine Grenze zwischen zwei Pools oder nur zwischen zwei Lanes meint.',
+ r5:'Kundenservice und Design gehören zu demselben Unternehmen. Prüfen Sie deshalb, ob separate Pools nötig sind.',
+ m1:'Achten Sie auf die Linienart, die Pfeilspitze und vor allem die Grenze zwischen den Beteiligten.',
+ m2:'Eine Nachricht zwischen zwei Abteilungen eines Unternehmens ist nicht dasselbe wie die Nachricht an einen externen Kunden.',
+ m3:'Jeder Beteiligte braucht einen Pool. Beachten Sie außerdem die Richtung der Nachricht.',
+ m4:'Senden: gefüllter Umschlag. Empfangen: leerer Umschlag. Der Sequenzfluss ist keine Nachricht.',
+ m5:'Denken Sie daran: Nachrichtenflüsse beschreiben Kommunikation, nicht die interne Reihenfolge.',
+ m6:'Stellen Sie zuerst fest, ob die genannten Rollen innerhalb desselben Unternehmens liegen.',
+ m7:'Prüfen Sie getrennt: interner Weg vom Vertrieb zum Einkauf und externer Weg vom Einkauf zum Lieferanten.',
+ m8:'Verwenden Sie zwei Pools; prüfen Sie, wann ein Ereignis eine Nachricht sendet und wann es auf die Antwort wartet.',
+ d1:'Ein Dokument ist keine Tätigkeit und keine Entscheidung. Suchen Sie nach einem Symbol mit einer gefalteten Ecke.',
+ d2:'Wer entscheidet über die Reihenfolge: ein Pfeil zwischen Tasks oder ein angehängtes Dokument?',
+ d3:'Unterscheiden Sie Informationen, die vor einer Tätigkeit gebraucht werden, von Ergebnissen, die dabei entstehen.',
+ d4:'Ein Task ist die Prüfung selbst; Datenobjekte sind Eingabe und Ergebnis. Die Datenassoziation verbindet beides.',
+ d5:'Eine Tätigkeit enthält meist ein Verb, ein Datenobjekt bezeichnet die Information.',
+ d6:'Bestellung und Druckvorlage sind Eingaben. Das Prüfprotokoll entsteht durch die Motivprüfung.',
+ e1:'Sehen Sie besonders auf das Innere des Endereignisses, nicht nur auf den Außenrand.',
+ e2:'Denken Sie an zwei gleichzeitig laufende Zweige: Welcher endet wirklich?',
+ e3:'Wird nur ein Zweig abgeschlossen oder soll die gesamte Prozessinstanz sofort gestoppt werden?',
+ e4:'Eine AND-Aufspaltung aktiviert beide Zweige. Erst eine vollständige Stornierung kann beide sofort beenden.',
+ e5:'Ein Terminierungs-Endereignis gilt für die ganze Prozessinstanz, nicht nur für eine Task.',
+ e6:'Wenn ohnehin nur ein Weg aktiv ist, muss nichts parallel gestoppt werden.',
+ e7:'Die Terminierung ist nur dann sinnvoll, wenn auch der andere laufende Zweig gestoppt werden soll.',
+ w1:'Hier kommunizieren zwei eigenständige Beteiligte miteinander.',
+ w2:'Eine Datenassoziation verbindet Informationen mit Tätigkeiten. Eine Nachricht verbindet Prozessbeteiligte.',
+ w3:'Vor dem Zeichnen sind Beteiligte und Zuständigkeiten zu klären. Erst dann Symbole und Wege festlegen.',
+ w4:'Kontrollieren Sie neben Symbolen auch alle möglichen Wege: Gibt es Sackgassen oder unzulässige Verbindungen?',
+ w5:'Fragen Sie: Wer? Was passiert? Welche Information? Was läuft gleichzeitig? Was wird gesendet?',
+ w6:'Prüfen Sie jeden Pfeil nach der Frage: Bleibt er in einem Pool oder überschreitet er dessen Grenze?',
+ w7:'Datenobjekte nicht in den Ablaufpfeil einbauen. Sie werden an Tätigkeiten angehängt.',
+ w8:'Zuerst Pools und Lanes festlegen. Danach Rückfrage/Antwort als Nachrichten und Motivanpassung als XOR-Schleife.',
+ w9:'Logo-Korrektur ist eine Schleife. Druckdatei und Rohlinge können anschließend parallel vorbereitet werden.',
+ w10:'Beginnen Sie mit Vertrieb und Kundenpool. Nach vollständigen Angaben teilen Sie den Ablauf in Design und Lager auf. Der AND-Join darf erst nach beiden Ergebnissen weiterführen.',
+ b1:'Von welchem Pool geht die Antwort aus, und welcher Pool empfängt sie?',
+ b2:'Eine Tätigkeit ist eine Handlung; eine Bestellnummer ist nur eine Information.',
+ b3:'Die Kundeninformation soll weiterlaufen – was würde ein vollständiger Stopp bewirken?',
+ b4:'Achten Sie bei der neuen Datei auf Nachrichtenaustausch, bei der Qualitätsprüfung auf die Rückschleife und danach auf AND.',
+ t1:'Ein Bereich innerhalb eines Unternehmens ist keine eigenständige Organisation.',
+ t2:'Der durchgezogene Pfeil bleibt innerhalb der Pool-Grenze.',
+ t3:'Nicht nur der Umschlag zählt: Prüfen Sie seinen Füllzustand.',
+ t4:'Drei verschiedene Aufgaben: Reihenfolge, Kommunikation, Verwendung von Dokumenten.',
+ t5:'Prüfen Sie insbesondere, ob Datenobjekte wirklich den Ablauf steuern können.',
+ t6:'Beginnen Sie mit den beiden Pools und platzieren Sie dazwischen die Nachricht.',
+ t7:'Ordnen Sie jeder Situation die Funktion des passenden BPMN-Bausteins zu.',
+ t8:'Ein Sequenzfluss darf keine Pool-Grenze passieren. Überlegen Sie, wie die Nachricht ankommt.',
+ t9:'Die Fragestellung spricht von einem vollständigen Stopp trotz paralleler Arbeiten.',
+ t10:'Trennen Sie die Schulfirma von der Druckerei. Beim fehlenden Motiv führt ein Weg zurück; die Vorbereitung läuft parallel.'
+};
+for(const task of ALL_TASKS)task.hint=TASK_HINTS[task.id];
+export const WR_BRIDGES={
+ roles:{title:'WR-Verbindung: fünf Abteilungen',body:'In WR lernen Sie die Aufgaben von Einkauf, Vertrieb, Personal, Buchhaltung und Produktion/Qualität kennen. Für ein BPMN-Modell sind das in der Regel fünf Lanes im gemeinsamen Pool „CampusPrint“ – keine fünf unterschiedlichen Unternehmenspools.',question:'Welche Lane würde im Großauftrag den Rohling-Bestand prüfen? Welche die zusätzlichen Kosten?'},
+ messages:{title:'WR-Verbindung: Anfrage und Rückmeldung',body:'Beim Großauftrag sendet die Schulklasse ihre Anfrage an CampusPrint. Das sind zwei Pools: Schulklasse und CampusPrint. Dagegen verbindet die interne Abstimmung zwischen Vertrieb und Einkauf zwei Lanes im selben Unternehmenspool.',question:'Zeigen Sie mit dem Finger eine interne und eine externe Übergabe im Teamprozess.'},
+ data:{title:'WR-Verbindung: Wichtige Unterlagen',body:'Für den Großauftrag werden Bestellmengen, Lieferangebote und Kosten benötigt. Bei der Reklamation sind Fotos, Bestellnummer und Prüfprotokoll wichtig. Diese Informationen sind Datenobjekte – die Prüfungen selbst bleiben Tasks.',question:'Was ist die Tätigkeit „Rechnung prüfen“ und was ist die „Rechnung“?'},
+ terminate:{title:'WR-Verbindung: Wenn ein Auftrag abgebrochen wird',body:'Lehnt die Schulklasse ein Angebot ab, endet ihr Auftrag regulär. Ein Terminierungs-Endereignis brauchen Sie erst, wenn noch andere laufende Prozesszweige ausdrücklich sofort gestoppt werden sollen.',question:'Läuft noch parallel eine Bearbeitung, die bei der Stornierung unbedingt beendet werden muss?'},
+ workshop:{title:'WR-Transfer: Gemeinsam modellieren',body:'In WR entwickeln Sie mit fünf Experten einen Geschäftsprozess aus einer Fallbeschreibung. Legen Sie zuerst den Pool CampusPrint mit den fünf Abteilungen als Lanes an, anschließend einen Pool für externe Kunden. Markieren Sie dann Tätigkeiten, Entscheidungen, Parallelität und Nachrichten.',question:'Welche Tätigkeiten können im Großauftrag gleichzeitig bearbeitet werden? Wo wird auf beide Ergebnisse gewartet?'}
+};
